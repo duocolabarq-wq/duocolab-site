@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Duo Colab Arquitetura</title>
-<meta name="description" content="Escritório de arquitetura e interiores em Recife. Do turbilhão ao ufa: a gente pega na sua mão do primeiro rabisco até o dia da mudança.">
+<meta name="description" content="Escritório de arquitetura e interiores em Recife. Projetamos, detalhamos e acompanhamos a obra até a entrega: o que foi projetado é o que é construído.">
 <link rel="icon" href="/img/logo_verde.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="canonical" href="https://duocolab-site.vercel.app/">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Duo Colab Arquitetura">
 <meta property="og:url" content="https://duocolab-site.vercel.app/">
 <meta property="og:title" content="Duo Colab Arquitetura · Recife">
-<meta property="og:description" content="Escritório de arquitetura e interiores em Recife. Do turbilhão ao ufa: a gente pega na sua mão do primeiro rabisco até o dia da mudança.">
+<meta property="og:description" content="Escritório de arquitetura e interiores em Recife. Projetamos, detalhamos e acompanhamos a obra até a entrega: o que foi projetado é o que é construído.">
 <meta property="og:image" content="https://duocolab-site.vercel.app/img/og-capa.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -128,46 +128,12 @@ section{scroll-margin-top:70px}
   .hero .conteudo{padding:0 var(--m) 64px;margin-top:-34px;gap:24px}
 }
 
-/* ---------- Manifesto ---------- */
-.manifesto{padding:clamp(90px,14vw,150px) var(--m);text-align:center;display:flex;flex-direction:column;align-items:center;gap:28px}
-.manifesto h2{font-size:clamp(44px,6.4vw,96px);max-width:14ch}
-.manifesto p{color:#4a453e;max-width:60ch}
-.quadro{width:100%;max-width:1400px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(90px,10vw,150px);gap:10px;margin-top:30px;text-align:left}
-.quadro figure{margin:0;overflow:hidden;background:var(--creme2);cursor:zoom-in}
-.quadro img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-.quadro figure:hover img{transform:scale(1.04)}
 .qa{grid-column:1/6;grid-row:span 3}.qb{grid-column:6/9;grid-row:span 2}.qc{grid-column:9/13;grid-row:span 2}
 .qd{grid-column:6/9;grid-row:span 3}.qe{grid-column:9/13;grid-row:span 2}.qf{grid-column:1/6;grid-row:span 2}
 .qg{grid-column:9/13;grid-row:span 3}.qh{grid-column:1/4;grid-row:span 2}.qi{grid-column:4/9;grid-row:span 2}.qj{grid-column:1/9;grid-row:span 2}.qk{grid-column:9/13;grid-row:span 2}
-@media (max-width:760px){.quadro{grid-template-columns:1fr 1fr;grid-auto-rows:120px}.quadro figure{grid-column:auto!important;grid-row:span 2!important}.quadro .qa,.quadro .qj,.quadro .qk{grid-column:1/3!important}}
-.ufa{margin-top:40px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.ufa h3{font-size:clamp(32px,4vw,58px);max-width:16ch}
-.ufa p{color:#4a453e;max-width:52ch}
 
 
-/* ---------- Portfólio: Apê de Bento ---------- */
-.portfolio{padding:0 var(--m) 120px}
-.port-cab{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:end;padding:60px 0 44px;border-top:1px solid var(--linha)}
-.port-cab h2{font-size:clamp(54px,7vw,112px)}
-.port-cab .contexto{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);line-height:1.2;color:#4a453e;margin-top:18px}
-.port-cab dl{display:grid;grid-template-columns:auto 1fr;margin:22px 0 0;border-top:1px solid var(--linha)}
-.port-cab dt,.port-cab dd{margin:0;padding:9px 0;border-bottom:1px solid var(--linha)}
-.port-cab dt{color:var(--suave);padding-right:30px}
-.port-cab .texto p+p{margin-top:14px}
-.port-cab .texto p{color:#4a453e}
-@media (max-width:900px){.port-cab{grid-template-columns:1fr;gap:26px}}
-.destaque{position:relative;overflow:hidden;cursor:zoom-in;background:var(--creme2)}
-.destaque img{width:100%;aspect-ratio:16/8.2;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.destaque:hover img{transform:scale(1.02)}
 .selo{position:absolute;top:16px;left:16px;background:var(--creme);color:var(--tinta);padding:6px 11px}
-.abas-amb{display:flex;gap:30px;overflow-x:auto;padding:26px 0 22px;scrollbar-width:none;position:sticky;top:57px;z-index:5;background:var(--creme)}
-.abas-amb button{flex:none;background:none;border:0;padding:0 0 6px;cursor:pointer;color:var(--suave);border-bottom:1px solid transparent}
-.abas-amb button:hover{color:var(--tinta)}
-.abas-amb button[aria-pressed="true"]{color:var(--tinta);border-bottom-color:var(--tinta)}
-.amb-texto{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;align-items:end;margin:6px 0 24px}
-.amb-texto h3{font-size:clamp(34px,3.6vw,54px)}
-.amb-texto p{color:#4a453e;font-size:14.5px}
-@media (max-width:760px){.amb-texto{grid-template-columns:1fr;gap:10px}}
 .mosaico{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 .mosaico figure{margin:0;overflow:hidden;background:var(--creme2);cursor:zoom-in;grid-column:span 3}
 .mosaico figure.larga{grid-column:span 6}
@@ -201,28 +167,7 @@ section{scroll-margin-top:70px}
 .f2 button{padding:6px 12px;font-size:10.5px}
 .filtros button:disabled{opacity:.45;cursor:default;border-style:dashed}
 .filtros button sup{font-size:9px;margin-left:4px;opacity:.7}
-.capa .cat{display:block;color:var(--suave);font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:3px}
-.capas:empty::after{content:"Nenhum projeto publicado nesta categoria ainda.";color:var(--suave)}
 .proj-sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,26px);color:#4a453e;margin-top:10px;line-height:1.2}
-.capas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 10px}
-@media (max-width:700px){.capas{grid-template-columns:1fr 1fr;gap:10px}.capa b{font-size:18px}}
-.capa{position:relative;border:0;padding:0;background:var(--creme2);cursor:pointer;text-align:left;font:inherit;color:inherit;overflow:hidden}
-.capa img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .4s;filter:saturate(.85)}
-.capa:hover img{transform:scale(1.04);filter:none}
-.capa span{display:block;padding:10px 12px 12px;background:var(--creme)}
-.capa b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.1}
-.capa small{display:block;color:var(--suave);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-top:4px}
-.capa small.subt{text-transform:none;letter-spacing:0;font-size:13px;font-family:var(--serif);font-style:italic;margin-top:2px}
-.capa[aria-pressed="true"]{outline:1px solid var(--tinta);outline-offset:3px}
-.capa[aria-pressed="true"] img{filter:none}
-.capa .selo{top:10px;left:10px;font-size:10px;padding:4px 8px}
-.proj-info{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:end;margin:40px 0 24px;scroll-margin-top:90px}
-.proj-info h3{font-size:clamp(36px,4vw,60px)}
-.proj-info p{color:#4a453e;font-size:14.5px}
-.proj-info dl{display:grid;grid-template-columns:auto 1fr;margin:16px 0 0;border-top:1px solid var(--linha)}
-.proj-info dt,.proj-info dd{margin:0;padding:8px 0;border-bottom:1px solid var(--linha)}
-.proj-info dt{color:var(--suave);padding-right:26px}
-@media (max-width:760px){.proj-info{grid-template-columns:1fr;gap:12px}}
 .mosaico.proj img{aspect-ratio:4/3.4}
 .mosaico.proj figure.larga img{aspect-ratio:16/8}
 .ad{margin-top:44px}
@@ -257,13 +202,6 @@ section{scroll-margin-top:70px}
 /* ---------- Processo ---------- */
 .processo{padding:110px var(--m);background:var(--creme2)}
 .processo h2,.servicos h2,.equipe h2{font-size:clamp(40px,4.6vw,68px);margin-bottom:46px}
-.etapas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);column-gap:56px}
-.etapas li{border-top:1px solid var(--linha);padding:26px 0 44px;display:flex;flex-direction:column;gap:12px}
-.etapas .n{font-family:var(--serif);font-size:20px;color:var(--suave)}
-.etapas h3{font-size:30px}
-.etapas p{font-size:14.5px;color:#4a453e}
-@media (max-width:900px){.etapas{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.etapas{grid-template-columns:1fr}}
 
 /* ---------- Serviços ---------- */
 .servicos{padding:110px var(--m);background:var(--tinta);color:var(--creme)}
@@ -423,11 +361,6 @@ footer.rodape img{width:54px}
 .ola h2{font-size:clamp(40px,5vw,64px)}
 .ola p{color:var(--suave);margin-top:6px}
 .cartao{background:#fff;border:1px solid var(--linha);padding:clamp(18px,2.4vw,28px);margin-bottom:16px}
-.capa-proj{padding:0;overflow:hidden}
-.capa-proj .ph{aspect-ratio:21/7;background:#ddd center/cover}
-.capa-proj .in{padding:20px clamp(18px,2.4vw,28px) 22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
-.capa-proj h3{font-size:clamp(26px,2.6vw,34px)}
-.capa-proj .sub{color:var(--suave);font-size:13.5px;margin-top:4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:12px;border:1px solid var(--linha);border-radius:999px;padding:3px 11px;background:#fff;display:inline-flex;align-items:center;gap:7px}
 .chip .d{width:7px;height:7px;border-radius:50%;background:var(--salvia)}
@@ -522,6 +455,158 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 @media (max-width:700px){.no-portal{grid-template-columns:1fr}}
 .ac-rodape{text-align:center;color:var(--suave);font-size:12.5px;margin-top:34px}
 .ac-rodape img{width:48px;margin:0 auto 10px;opacity:.85}
+/* ---------- Hero: lead ---------- */
+.hero h1{font-size:clamp(42px,5.2vw,88px);max-width:13ch}
+.hero-lead{font-size:clamp(15px,1.25vw,17.5px);line-height:1.7;max-width:40ch;opacity:.92}
+
+/* ---------- Método ---------- */
+.metodo{padding:clamp(90px,12vw,140px) var(--m) clamp(80px,10vw,120px)}
+.met-cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:50px;align-items:end}
+.met-cab h2{font-size:clamp(44px,6vw,92px);max-width:11ch}
+.met-cab p{color:#4a453e}
+.frentes{list-style:none;margin:60px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
+.frentes li{border-top:1px solid var(--tinta);padding:24px 0 10px;display:flex;flex-direction:column;gap:12px}
+.frentes .rot{color:var(--terra)}
+.frentes h3{font-size:clamp(26px,2.4vw,34px)}
+.frentes p{font-size:14.5px;color:#4a453e}
+.assina{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,30px);color:var(--verde);margin-top:56px;max-width:none}
+@media (max-width:900px){.met-cab{grid-template-columns:1fr;gap:20px}.frentes{grid-template-columns:1fr;margin-top:36px}.frentes li{padding-bottom:26px}}
+
+/* ---------- Cards de projeto ---------- */
+.capas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px;margin:30px 0 10px}
+.capas:empty::after{content:"Nenhum projeto publicado nesta categoria ainda.";color:var(--suave)}
+.capa{position:relative;display:flex;flex-direction:column;border:0;padding:0;background:none;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.capa .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--creme2)}
+.capa .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .4s;filter:saturate(.9)}
+.capa:hover .im img{transform:scale(1.04);filter:none}
+.capa .selo{top:14px;left:14px;font-size:10px;padding:5px 10px}
+.capa .selo.obra{background:var(--verde);color:var(--creme)}
+.capa .selo.proj{background:var(--tinta);color:var(--creme)}
+.capa .tx{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding-top:14px}
+.capa .cat{display:block;color:var(--suave);font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}
+.capa b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(22px,1.9vw,27px);line-height:1.1}
+.capa small{display:block;color:var(--suave);font-size:12.5px;margin-top:3px}
+.capa .abrir{flex:none;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid currentColor;white-space:nowrap}
+.capa.grande{grid-column:span 2}
+.capa.grande .im{aspect-ratio:auto;flex:1;min-height:420px}
+.capa.grande b{font-size:clamp(28px,2.8vw,40px)}
+@media (max-width:900px){.capas{grid-template-columns:repeat(2,minmax(0,1fr))}.capa.grande .im{flex:none;min-height:0;aspect-ratio:4/3}}
+@media (max-width:560px){.capas{grid-template-columns:1fr;gap:30px}.capa.grande{grid-column:auto}.capa.grande .im{aspect-ratio:4/5}}
+
+/* ---------- Como trabalhamos ---------- */
+.fases{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
+.fases > li{border-top:1px solid var(--linha);padding:26px 0 40px;display:flex;flex-direction:column;gap:12px}
+.fases > li.obra{border-top:2px solid var(--verde)}
+.fases .n{font-family:var(--serif);font-size:20px;color:var(--rosa)}
+.fases h3{font-size:clamp(28px,2.6vw,36px)}
+.fases p{font-size:14.5px;color:#4a453e}
+.fases ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.fases ul li{border:1px solid var(--linha);padding:5px 10px;font-size:9.5px;color:var(--suave)}
+@media (max-width:900px){.fases{grid-template-columns:1fr}}
+.serv-intro{color:rgba(242,238,232,.75);margin:-26px 0 34px}
+
+/* ---------- Estudo de caso ---------- */
+.caso{position:fixed;inset:0;z-index:50;background:var(--creme);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.caso.on{opacity:1;visibility:visible}
+.caso:focus{outline:none}
+.cs-barra{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:22px;padding:12px var(--m);background:rgba(242,238,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.cs-volta{background:none;border:0;cursor:pointer;padding:10px 0;white-space:nowrap}
+.cs-nome{font-family:var(--serif);font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.cs-indice{display:flex;gap:20px}
+.cs-indice button{background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--suave);font-size:10.5px;transition:color .3s}
+.cs-indice button.at{color:var(--terra)}
+.cs-cta{background:var(--tinta);color:var(--creme);padding:11px 18px;white-space:nowrap;font-size:10.5px}
+.cs-prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--terra)}
+@media (max-width:1100px){.cs-indice{display:none}}
+@media (max-width:560px){.cs-nome{visibility:hidden}.cs-cta{padding:10px 12px;letter-spacing:.14em}}
+
+.cs-capa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:calc(100svh - 58px);min-height:560px}
+.cs-capa .tx{display:flex;flex-direction:column;justify-content:flex-end;gap:18px;padding:56px var(--m)}
+.cs-capa .rot{color:var(--suave)}
+.cs-capa h1{font-size:clamp(46px,5.8vw,96px)}
+.cs-capa h1 em{color:var(--verde)}
+.cs-capa .sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.8vw,24px);color:#4a453e;margin-top:-6px}
+.cs-capa .ph{position:relative;overflow:hidden;background:var(--creme2)}
+.cs-capa .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.05);transition:transform 2.4s ease}
+.caso.on .cs-capa .ph img{transform:none}
+@media (max-width:820px){.cs-capa{grid-template-columns:1fr;height:auto;min-height:0}.cs-capa .ph{height:62svh;order:-1}.cs-capa .tx{padding:32px var(--m) 40px}}
+.cs-ficha{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 var(--m);border-bottom:1px solid var(--linha)}
+.cs-ficha div{padding:24px 18px 24px 0;font-size:14.5px}
+.cs-ficha div+div{padding-left:18px;border-left:1px solid var(--linha)}
+.cs-ficha b{display:block;font-weight:400;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--salvia);margin-bottom:6px}
+@media (max-width:760px){.cs-ficha{grid-template-columns:1fr 1fr}.cs-ficha div,.cs-ficha div+div{padding:16px 10px 16px 0;border-left:0;border-bottom:1px solid var(--linha)}}
+
+.cs-cap{padding:clamp(80px,10vw,120px) var(--m) 0;scroll-margin-top:60px}
+.cs-num{display:flex;gap:16px;align-items:baseline;margin-bottom:18px}
+.cs-num span:first-child{font-family:var(--serif);font-size:20px;color:var(--rosa)}
+.cs-num .rot{color:var(--suave)}
+.cs-cap h2,.cs-compara h2{font-size:clamp(36px,4.8vw,66px);max-width:14em}
+.cs-lead{margin-top:20px;font-size:16px;color:#4a453e;max-width:38em}
+.cs-lead+.cs-lead{margin-top:14px}
+.cs-duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:start}
+.cs-duas .cs-lead:first-child{margin-top:0}
+@media (max-width:820px){.cs-duas{grid-template-columns:1fr;gap:28px}}
+.cs-lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.cs-lista li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--linha);font-size:14.5px}
+.cs-lista li span:last-child{color:var(--suave);font-size:12.5px;text-align:right}
+.cs-fig{margin:0;cursor:zoom-in}
+.cs-fig .ph{position:relative;overflow:hidden;background:var(--creme2)}
+.cs-fig .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.cs-fig:hover .ph img{transform:scale(1.03)}
+.cs-fig figcaption{font-size:12.5px;color:var(--suave);padding-top:10px}
+.cs-fig figcaption b{font-weight:400;color:var(--tinta);margin-right:8px}
+.cs-tec{background:#fff;padding:clamp(14px,3vw,40px);border:1px solid rgba(31,28,24,.08)}
+.cs-tec img{width:100%;height:auto}
+.cs-mt{margin-top:48px}
+.cs-renders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cs-renders .ph{aspect-ratio:16/10}
+.cs-renders .cs-fig:first-child{grid-column:1/-1}
+.cs-renders .cs-fig:first-child .ph{aspect-ratio:16/7.5}
+.cs-renders.tres{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){.cs-renders{grid-template-columns:1fr}.cs-renders .cs-fig:first-child .ph{aspect-ratio:16/10}}
+.cs-mais{margin-top:22px}
+.cs-obra{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:44px;align-items:start}
+.cs-obra .ph{aspect-ratio:4/5}
+.cs-marcos{list-style:none;margin:28px 0 0;padding:0 0 0 22px;border-left:1px solid var(--salvia)}
+.cs-marcos li{position:relative;padding-bottom:20px;font-size:14.5px;color:#4a453e}
+.cs-marcos li::before{content:"";position:absolute;left:-27px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--creme);border:1px solid var(--terra)}
+.cs-marcos b{display:block;font-weight:400;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+@media (max-width:820px){.cs-obra{grid-template-columns:1fr}}
+.cs-compara{background:var(--creme2);margin-top:clamp(80px,10vw,120px);padding:clamp(80px,10vw,110px) var(--m)}
+.cs-par{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;margin-top:44px}
+.cs-par.igual{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cs-par+.cs-par{margin-top:56px}
+.cs-par .cs-fig .ph{height:100%;min-height:100%}
+.cs-par .cs-fig.r .ph{aspect-ratio:16/9.6;height:auto}
+.cs-par.igual .cs-fig .ph{aspect-ratio:3/4;height:auto}
+.cs-par .tag{position:absolute;top:14px;left:14px;z-index:2;background:var(--creme);color:var(--tinta);padding:5px 10px;font-size:10px;border-radius:0;border:0;letter-spacing:.22em;font-weight:400}
+.cs-par .tag.e{background:var(--verde);color:var(--creme)}
+.cs-par p{grid-column:1/-1;font-size:13.5px;color:#5e574e;max-width:48em;padding-top:6px}
+.cs-par p b{font-weight:400;color:var(--tinta)}
+@media (max-width:760px){.cs-par,.cs-par.igual{grid-template-columns:1fr}.cs-par .cs-fig:not(.r) .ph{aspect-ratio:4/5;height:auto;min-height:0}}
+.cs-fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cs-fotos .ph{aspect-ratio:4/5}
+@media (max-width:700px){.cs-fotos{grid-template-columns:1fr 1fr}.cs-fotos .cs-fig:first-child{grid-column:1/-1}}
+.cs-final{margin-top:clamp(80px,10vw,120px);background:var(--verde);color:var(--creme);padding:clamp(70px,9vw,100px) var(--m)}
+.cs-final .rot{color:var(--salvia)}
+.cs-final h2{font-size:clamp(34px,4.4vw,60px);margin-top:14px}
+.cs-final .cs-lista{border-color:rgba(242,238,232,.2);margin-top:14px}
+.cs-final .cs-lista li{border-color:rgba(242,238,232,.2)}
+.cs-final .cs-lista li span:last-child{color:#cfd3c4}
+.cs-final .cs-duas{align-items:end}
+.cs-botoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.cs-botoes .btn{background:var(--creme);color:var(--tinta)}
+.cs-botoes .btn.lin{background:none;color:var(--creme);border:1px solid rgba(242,238,232,.5)}
+.cs-prox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:30px;padding:60px var(--m) 80px;width:100%;background:none;border:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.cs-prox .ph{aspect-ratio:16/10;overflow:hidden;background:var(--creme2)}
+.cs-prox img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.cs-prox:hover img{transform:scale(1.04)}
+.cs-prox .rot{color:var(--suave)}
+.cs-prox h3{font-size:clamp(28px,3.4vw,46px);margin-top:8px}
+@media (max-width:640px){.cs-prox{grid-template-columns:1fr}}
+.rev{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rev.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -537,8 +622,9 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
           <li><a href="#projetos-residencial">Residencial</a></li>
           <li><a href="#projetos-comercial">Comercial</a></li>
         </ul></li>
-      <li><a href="#mostras">Mostras</a></li>
+      <li><a href="#processo">Como trabalhamos</a></li>
       <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#mostras">Mostras</a></li>
       <li><a href="#sobre">Sobre nós</a></li>
       <li><a href="#proposta">Proposta</a></li>
     </ul>
@@ -551,8 +637,9 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 <section class="hero" id="inicio">
   <img src="/img/equipe/capa-magda-maisa-jacauna.jpg" alt="Magda e Maísa, arquitetas e sócias da Duo Colab, no ambiente que assinaram na Mostra Jacaúna">
   <div class="conteudo">
-    <h1>Arquitetura e interiores para a vida real.</h1>
-    <p class="rot sub">Magda e Maísa · Duo Colab<br>Recife, desde 2021.</p>
+    <h1>Projetamos, detalhamos e acompanhamos até a obra pronta.</h1>
+    <p class="hero-lead">Arquitetura e interiores em Recife: residências, consultórios e escritórios. Do primeiro desenho à entrega da chave, o que foi projetado é o que é construído.</p>
+    <p class="rot sub">Magda e Maísa · Duo Colab · Recife, desde 2021</p>
     <div class="acoes">
       <a class="rot link" href="#projetos">Ver projetos <span class="seta" aria-hidden="true">→</span></a>
       <a class="rot link" href="#proposta">Pedir proposta <span class="seta" aria-hidden="true">→</span></a>
@@ -563,30 +650,21 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 
 <main>
 
-<!-- ================= MANIFESTO ================= -->
-<section class="manifesto" aria-labelledby="t-turb">
-  <span class="rot">Manifesto</span>
-  <h2 id="t-turb">Nós guiamos você do turbilhão ao ufa.</h2>
-  <p>Todo projeto começa num turbilhão: dinheiro, prazo, decisões, fornecedores e aquele frio na barriga. A gente chegou nessa frase porque é exatamente o que vemos acontecer com cada cliente. Nosso papel é atravessar esse turbilhão junto com você, organizando escolhas, cuidando de cada etapa e traduzindo o que você quer em cor, textura, ritmo e material, até o "ufa": o alívio de ver tudo pronto, com a sua cara.</p>
-  <p>Não fazemos casa de revista: fazemos casa real, a partir de uma conversa aberta, sem você ficar travado ou com vergonha de dizer o que quer.</p>
-  <div class="quadro" aria-label="Ambientes concluídos pela Duo Colab">
-    <figure class="qa" data-zoom-src="/img/proj/ped-1-espera.jpg" data-zoom-legenda="Consultório pediátrico · espera" data-grupo="quadro"><img src="/img/proj/ped-1-espera.jpg" alt="Consultório pediátrico · espera" loading="lazy"></figure>
-    <figure class="qb" data-zoom-src="/img/proj/vald-1-varanda.jpg" data-zoom-legenda="Edifício Valdemar de Oliveira · varanda" data-grupo="quadro"><img src="/img/proj/vald-1-varanda.jpg" alt="Edifício Valdemar de Oliveira · varanda" loading="lazy"></figure>
-    <figure class="qc" data-zoom-src="/img/proj/sind-1-recepcao-reuniao.jpg" data-zoom-legenda="Sede dos Peritos Criminais · recepção" data-grupo="quadro"><img src="/img/proj/sind-1-recepcao-reuniao.jpg" alt="Sede dos Peritos Criminais · recepção" loading="lazy"></figure>
-    <figure class="qd" data-zoom-src="/img/proj/ped-7-mural.jpg" data-zoom-legenda="Consultório pediátrico · mural" data-grupo="quadro"><img src="/img/proj/ped-7-mural.jpg" alt="Consultório pediátrico · mural" loading="lazy"></figure>
-    <figure class="qe" data-zoom-src="/img/proj/vald-3-jantar-estar.jpg" data-zoom-legenda="Edifício Valdemar de Oliveira · jantar e estar" data-grupo="quadro"><img src="/img/proj/vald-3-jantar-estar.jpg" alt="Edifício Valdemar de Oliveira · jantar e estar" loading="lazy"></figure>
-    <figure class="qf" data-zoom-src="/img/proj/sind-3-espera.jpg" data-zoom-legenda="Sede dos Peritos Criminais · espera" data-grupo="quadro"><img src="/img/proj/sind-3-espera.jpg" alt="Sede dos Peritos Criminais · espera" loading="lazy"></figure>
-    <figure class="qg" data-zoom-src="/img/proj/ped-3-consultorio.jpg" data-zoom-legenda="Consultório pediátrico · atendimento" data-grupo="quadro"><img src="/img/proj/ped-3-consultorio.jpg" alt="Consultório pediátrico · atendimento" loading="lazy"></figure>
-    <figure class="qh" data-zoom-src="/img/proj/vald-4-banheiro.jpg" data-zoom-legenda="Edifício Valdemar de Oliveira · banheiro" data-grupo="quadro"><img src="/img/proj/vald-4-banheiro.jpg" alt="Edifício Valdemar de Oliveira · banheiro" loading="lazy"></figure>
-    <figure class="qi" data-zoom-src="/img/proj/sind-2-copa.jpg" data-zoom-legenda="Sede dos Peritos Criminais · copa" data-grupo="quadro"><img src="/img/proj/sind-2-copa.jpg" alt="Sede dos Peritos Criminais · copa" loading="lazy"></figure>
-    <figure class="qj" data-zoom-src="/img/proj/ped-2-recepcao.jpg" data-zoom-legenda="Consultório pediátrico · recepção" data-grupo="quadro"><img src="/img/proj/ped-2-recepcao.jpg" alt="Consultório pediátrico · recepção" loading="lazy" style="object-position:50% 62%"></figure>
-    <figure class="qk" data-zoom-src="/img/proj/sind-5-detalhe.jpg" data-zoom-legenda="Sede dos Peritos Criminais · detalhe" data-grupo="quadro"><img src="/img/proj/sind-5-detalhe.jpg" alt="Sede dos Peritos Criminais · detalhe" loading="lazy"></figure>
+<!-- ================= MÉTODO ================= -->
+<section class="metodo" id="metodo" aria-labelledby="t-metodo">
+  <div class="met-cab">
+    <div>
+      <span class="rot olho">Nosso método</span>
+      <h2 id="t-metodo">Nosso trabalho só termina na obra.</h2>
+    </div>
+    <p>Um projeto bonito no papel não basta. Ele precisa caber no orçamento, ser executável e chegar à obra com cada medida, material e ponto de luz definidos. Por isso a Duo trabalha em três frentes, do primeiro desenho à entrega da chave.</p>
   </div>
-  <div class="ufa">
-    <span class="rot">O ufa</span>
-    <h3>Calma de praia, não calma de lago.</h3>
-    <p>É o alívio do fim da maratona: o espaço pronto, vivo e com movimento, do jeito de quem vai usar.</p>
-  </div>
+  <ol class="frentes">
+    <li><span class="rot">Projetar</span><h3>Necessidades viram um projeto viável</h3><p>Rotina, gostos, prazo e orçamento organizados numa proposta em planta e em 3D, que você aprova antes de qualquer obra.</p></li>
+    <li><span class="rot">Detalhar</span><h3>Cada decisão vira desenho técnico</h3><p>Marcenaria, iluminação, elétrica, revestimentos e pedras detalhados para fornecedores e equipe de obra executarem sem improviso.</p></li>
+    <li><span class="rot">Acompanhar</span><h3>Presença na obra até a última peça</h3><p>Visitas técnicas, conferência de medidas e acabamentos e diálogo direto com marceneiro, construtora e fornecedores até a entrega.</p></li>
+  </ol>
+  <p class="assina">Do turbilhão ao ufa: a gente atravessa a obra junto com você.</p>
 </section>
 
 <!-- ================= PORTFÓLIO ================= -->
@@ -594,47 +672,12 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
   <div class="cab">
     <div>
       <span class="rot olho">Portfólio</span>
-      <h2 id="t-mais">Casas, consultórios<br>e escritórios.</h2>
+      <h2 id="t-mais">Projetos do papel à obra.</h2>
     </div>
-    <p>Residências e espaços de trabalho: reformas de apartamentos antigos, interiores de apartamentos novos, escritórios e consultórios. Filtre por tipo e escolha um projeto para ver as imagens. Quando há fotos da obra pronta, elas aparecem primeiro.</p>
+    <p>Cada projeto mostra o caminho completo: o que foi pedido, o que foi projetado, como a obra foi acompanhada e o resultado. Sempre que possível, com as perspectivas de projeto ao lado das fotos reais da obra pronta.</p>
   </div>
   <div class="filtros" id="filtros"><div class="f1 rot" id="f1" role="group" aria-label="Categoria"></div><div class="f2 rot" id="f2" role="group" aria-label="Subcategoria"></div></div>
   <div class="capas" id="capas" role="group" aria-label="Projetos"></div>
-  <div class="proj-info" id="projInfo"><div><span class="rot olho" id="projTipo"></span><h3 id="projNome"></h3><p class="proj-sub" id="projSub" hidden></p></div><div><p id="projTexto"></p><dl class="rot" id="projDl"></dl></div></div>
-  <div class="mosaico proj" id="projMos"></div>
-  <div class="ad" id="projAD" hidden></div>
-  <p class="rot nota" id="projNota"></p>
-</section>
-
-<!-- ======================= DESTAQUE: APÊ DE BENTO ======================= -->
-<section class="portfolio" id="ape-de-bento" aria-labelledby="t-proj">
-  <div class="port-cab">
-    <div>
-      <span class="rot olho">Em destaque · Residencial · Apartamento</span>
-      <h2 id="t-proj">Apê de Bento</h2>
-      <p class="contexto">Seis semanas do contrato à mudança.</p>
-    </div>
-    <div class="texto">
-      <p>Uma cliente que ama cinza e uma mudança já marcada. A base ficou clara e neutra, como ela pediu. A madeira e os verdes foram sugestão nossa, para dar personalidade sem perder a calma: o cinza esverdeado da marcenaria, o travertino, o tijolinho e os puxadores dourados.</p>
-      <p>O nome é do Bento, o cachorro da família e dono oficial do apê.</p>
-      <dl class="rot">
-        <dt>Local</dt><dd>Boa Viagem · PE</dd>
-        <dt>Área</dt><dd>77,67 m²</dd>
-        <dt>Ambientes</dt><dd>Sala, suítes e escritório</dd>
-        <dt>Status</dt><dd>Em obra</dd>
-      </dl>
-    </div>
-  </div>
-
-  <div class="destaque" data-zoom-src="/img/bento-render-jantar.jpg" data-zoom-legenda="Sala de estar e jantar">
-    <img src="/img/bento-render-jantar.jpg" alt="Sala integrada com sofá claro, parede de tijolinho, mesa de jantar de madeira e pendente de globos" loading="lazy">
-    <span class="selo rot">Em obra</span>
-  </div>
-
-  <div class="abas-amb rot" id="abasAmb" role="group" aria-label="Ambientes do projeto"></div>
-  <div class="amb-texto"><h3 id="ambNome"></h3><p id="ambTexto"></p></div>
-  <div class="mosaico" id="mosaico"></div>
-  <p class="rot nota">Imagens do projeto (renders). Fotos do apê pronto em breve.</p>
 </section>
 
 <!-- ======================= MOSTRAS ======================= -->
@@ -655,15 +698,24 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 
 <!-- ================= PROCESSO ================= -->
 <section class="processo" id="processo" aria-labelledby="t-como">
-  <span class="rot olho">Processo</span>
-  <h2 id="t-como">Como é contratar a Duo</h2>
-  <ol class="etapas">
-    <li><span class="n">01</span><h3>Conversa</h3><p>Primeiro contato pelo WhatsApp e uma videochamada com as arquitetas para entender seu momento.</p></li>
-    <li><span class="n">02</span><h3>Briefing</h3><p>Um questionário feito para você: rotina, gostos, o que não funciona hoje, prazo e orçamento.</p></li>
-    <li><span class="n">03</span><h3>Levantamento</h3><p>Medimos o espaço parede por parede e conferimos as plantas da construtora com a realidade.</p></li>
-    <li><span class="n">04</span><h3>Criação</h3><p>Suas referências viram uma ideia só sua, em desenho 2D e 3D, apresentada no escritório ou online.</p></li>
-    <li><span class="n">05</span><h3>Detalhes e fornecedores</h3><p>Materiais, marcenaria, iluminação e a indicação de fornecedores que a gente conhece e filtra.</p></li>
-    <li><span class="n">06</span><h3>Obra e chave</h3><p>Acompanhamos a obra até a entrega. E, durante tudo isso, você acompanha o projeto pela Área do Cliente.</p></li>
+  <span class="rot olho">Como trabalhamos</span>
+  <h2 id="t-como">Do primeiro contato à entrega da chave</h2>
+  <ol class="fases">
+    <li>
+      <span class="n">01</span><h3>Projeto</h3>
+      <p>Conversa com as arquitetas, briefing sobre rotina, prazo e orçamento e levantamento do imóvel parede por parede. Desenvolvemos o estudo em planta e 3D até a proposta estar aprovada por você.</p>
+      <ul class="rot"><li>Conversa e briefing</li><li>Levantamento</li><li>Estudo em 2D e 3D</li></ul>
+    </li>
+    <li>
+      <span class="n">02</span><h3>Desenvolvimento técnico</h3>
+      <p>Caderno técnico completo: layout, forro e iluminação, pontos elétricos, revestimentos e tintas, mais o detalhamento da marcenaria e das peças sob medida. Analisamos os projetos dos fornecedores antes da produção.</p>
+      <ul class="rot"><li>Caderno técnico</li><li>Detalhamentos</li><li>Fornecedores</li></ul>
+    </li>
+    <li class="obra">
+      <span class="n">03</span><h3>Obra</h3>
+      <p>Visitas técnicas com registro de decisões e pendências, conferência do que foi executado e vistoria final antes da mudança. Você acompanha tudo pela Área do Cliente.</p>
+      <ul class="rot"><li>Visitas técnicas</li><li>Atas e croquis</li><li>Entrega</li></ul>
+    </li>
   </ol>
   <p class="rot" style="color:var(--suave)">O projeto pode ser contratado inteiro ou por etapas.</p>
 </section>
@@ -672,6 +724,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 <section class="servicos" id="servicos" aria-labelledby="t-servicos">
   <span class="rot olho">Serviços</span>
   <h2 id="t-servicos">O que fazemos</h2>
+  <p class="serv-intro">Do projeto à execução, em pacote completo ou por etapas. Abra cada serviço para ver o que você recebe.</p>
   <ul class="serv-lista" id="servLista"></ul>
   <div class="pacotes">
     <div class="pacote"><span class="rot">Construção · Pacote 1</span><h4>Legal</h4><p>O projeto para aprovar na Prefeitura e tirar a obra do papel com tudo em dia.</p></div>
@@ -687,7 +740,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
       <span class="rot olho">Sobre nós</span>
       <h2 id="t-sobre">Duas arquitetas.<br>Uma equipe.<br>Muita colaboração.</h2>
       <p>A Duo Colab nasceu em 2021, em Recife, fundada pelas arquitetas Magda Mendes e Maísa Assunção. Começou remota, em plena pandemia, e em 2022 ganhou endereço no Espinheiro, onde está até hoje.</p>
-      <p>Somos duas, mas sempre trabalhamos em equipe. Hoje somos seis, cada uma no seu papel, e é esse time que acompanha seu projeto do briefing à entrega da chave.</p>
+      <p>Somos duas, mas sempre trabalhamos em equipe. Hoje somos seis, entre arquitetas, designer, desenho técnico e administrativo, e é esse time que acompanha seu projeto do briefing à entrega da chave.</p>
       <p>Magda e Maísa se conheceram na faculdade, em 2011. Desde então, nunca perderam a afinidade de trabalho, e o sonho do escritório próprio se realizou em 2021.</p>
       <p>A Duo Colab já nasceu com uma ideia clara: trabalhar em equipe, nunca só as duas e nunca dividindo os clientes entre elas. Cada cliente é atendido pelas duas e por uma equipe inteira, com cada pessoa dando o melhor que tem.</p>
     </div>
@@ -802,7 +855,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
     <div class="rod-marca">
       <img src="/img/cobogo.png" alt="">
       <p class="rod-nome">Duo Colab<br>Arquitetura</p>
-      <p class="rod-frase">Nós guiamos você do turbilhão ao ufa.</p>
+      <p class="rod-frase">Nosso trabalho só termina na obra.</p>
     </div>
     <div class="rod-contatos">
       <span class="rot">Fale com a gente</span>
@@ -825,6 +878,18 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 
 <a class="zap-flutua" href="https://wa.me/5581996252833?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Duo%20Colab%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.2-1.6A11.8 11.8 0 0 0 20.5 3.5zM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.7zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3z" fill="currentColor" stroke="none"/></svg></a>
 
+<!-- ================= ESTUDO DE CASO ================= -->
+<div class="caso" id="caso" role="dialog" aria-modal="true" aria-labelledby="csNome" tabindex="-1" hidden>
+  <div class="cs-barra">
+    <button type="button" class="rot cs-volta" id="csFecha">← Projetos</button>
+    <span class="cs-nome" id="csNome"></span>
+    <nav class="cs-indice rot" id="csIndice" aria-label="Etapas do projeto"></nav>
+    <a class="cs-cta rot" href="#proposta" id="csCta">Quero um projeto assim</a>
+    <span class="cs-prog" id="csProg"></span>
+  </div>
+  <div id="csCorpo"></div>
+</div>
+
 <!-- ================= LIGHTBOX ================= -->
 <dialog id="zoom" aria-label="Imagem ampliada">
   <div class="z">
@@ -838,104 +903,200 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 
 <script>
 /* =====================================================================
-   PORTFÓLIO · Apê de Bento (somente renders / ambientes projetados)
+   PROJETOS · cards + estudo de caso (somente bairro e estado, sem nomes de clientes)
+   Cada projeto vira um estudo de caso. Seções sem dados são omitidas.
    ===================================================================== */
-const ambientes = [
-  { nome:"Sala de estar e jantar",
-    texto:"Rack suspenso, painel de madeira até o teto, prateleiras e um buffet de pegada retrô. A TV mudou de lado e o antigo canto da TV virou varanda, com tijolinho, mesa e conversa.",
-    fotos:[["bento-projeto-4.jpg","larga"],["bento-projeto-1.jpg"],["bento-projeto-2.jpg"],["bento-projeto-3.jpg","larga"]] },
-  { nome:"Suíte do casal",
-    texto:"Cabeceira em painel de madeira com luz quente embutida na marcenaria. Uma suíte compacta que ficou calma e acolhedora.",
-    fotos:[["bento-render-suite.jpg","larga"]] },
-  { nome:"Quarto de João, que ama tênis",
-    texto:"Atemporal, sem azul e sem cores marcantes: cinza esverdeado com madeira, mesa de estudos e detalhes que lembram o tênis, como o quadriculado e as raquetes na parede.",
-    fotos:[["bento-joao-render-1.jpg","larga"],["bento-joao-render-5.jpg"],["bento-joao-render-4.jpg"],["bento-joao-render-2.jpg"],["bento-joao-render-3.jpg"],["bento-joao-projeto-1.jpg","larga"]] },
-  { nome:"Hóspedes e escritório",
-    texto:"Painel de cabeceira, armário com portas novas e uma área de estudos com bancada em pedra, escrivaninha e móvel da impressora.",
-    fotos:[["bento-render-escritorio.jpg","larga"],["bento-hospedes-par-1.jpg"],["bento-hospedes-projeto-1.jpg"],["bento-hospedes-projeto-2.jpg"],["bento-hospedes-projeto-3.jpg"],["bento-hospedes-projeto-4.jpg","larga"]] }
-];
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let ambSel = 0;
-function desenhaAmb(){
-  $("abasAmb").innerHTML = ambientes.map((a,i)=>`<button type="button" aria-pressed="${i===ambSel}" data-i="${i}">${String(i+1).padStart(2,"0")} · ${esc(a.nome)}</button>`).join("");
-  const a = ambientes[ambSel];
-  $("ambNome").textContent = a.nome; $("ambTexto").textContent = a.texto;
-  const m = $("mosaico"); m.classList.remove("entra"); void m.offsetWidth; m.classList.add("entra");
-  m.innerHTML = a.fotos.map(([f,c],i)=>`<figure class="${c||""}" style="animation-delay:${i*60}ms" data-zoom-src="/img/${f}" data-zoom-legenda="${esc(a.nome)}" data-grupo="amb"><img src="/img/${f}" alt="${esc(a.nome)}, projeto" loading="lazy"></figure>`).join("");
-}
-$("abasAmb").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; ambSel = +b.dataset.i; desenhaAmb(); });
-desenhaAmb();
+const I = f => f.startsWith("/") ? f : "/img/"+f;
+const P = f => "/img/proj/"+f;
 
-/* =====================================================================
-   MAIS PROJETOS (somente bairro e estado, sem nomes de clientes)
-   ===================================================================== */
 const projetos = [
-  { id:"bento", cat:"Residencial", sub:"Apartamentos", nome:"Apê de Bento", tipo:"Interiores", bairro:"Boa Viagem · PE", status:"Em obra", capa:"/img/bento-render-jantar.jpg", link:"#ape-de-bento" },
-  { id:"ped", cat:"Comercial", sub:"Consultórios", nome:"Consultório pediátrico no Edifício JAM Olinda", subtitulo:"Dra. Ana Celma e Dra. Magali Pedrosa", tipo:"Saúde · Interiores", bairro:"Casa Caiada · PE", status:"Finalizado", midia:"Fotos da obra pronta",
-    texto:"Consultório de 40 m² com recepção, espera, copa, lavabo e sala de atendimento. Montanhas pintadas, arcos na marcenaria e cores suaves para a criança se sentir em casa.",
-    fotos:[["ped-1-espera.jpg","Espera"],["ped-2-recepcao.jpg","Recepção"],["ped-3-consultorio.jpg","Sala de atendimento"],["ped-4-mesa-mural.jpg","Mesa e mural"],["ped-5-exame.jpg","Bancada de exame"],["ped-6-recreacao.jpg","Cantinho das crianças"],["ped-7-mural.jpg","Mural do sol e das montanhas"],["ped-8-luminarias.jpg","Luminárias do consultório"],["ped-9-janela.jpg","Mesa diante da janela"]],
-    ad:[{antes:"ped-antes-espera.jpg", posA:"8% 50%", depois:"ped-depois-espera-magda.jpg", titulo:"Espera", texto:"Magda no mesmo canto: sala vazia no levantamento, espera pronta com o mural de montanhas."},
-        {antes:"ped-antes-recreacao.jpg", posA:"50% 50%", depois:"ped-depois-recreacao.jpg", titulo:"Cantinho das crianças", texto:"Maísa de braços abertos no espaço vazio e, depois, no mesmo lugar, já com mural, banco e mesinha."}] },
-  { id:"sind", cat:"Comercial", sub:"Escritórios", nome:"Sede dos Peritos Criminais de Pernambuco", tipo:"Corporativo · Interiores", bairro:"Ilha do Leite · PE", status:"Finalizado", midia:"Fotos da obra pronta",
-    texto:"Recepção, sala de reunião, copa e espera pensadas para receber bem, com marcenaria sob medida e cor nos pontos certos.",
-    fotos:[["sind-1-recepcao-reuniao.jpg","Recepção e reunião"],["sind-3-espera.jpg","Espera"],["sind-2-copa.jpg","Copa"],["sind-4-estante.jpg","Estante"],["sind-5-detalhe.jpg","Detalhe"]] },
-  { id:"vald", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento no Edifício Valdemar de Oliveira", tipo:"Reforma de apartamento antigo", bairro:"Boa Viagem · PE", status:"Finalizado", midia:"Fotos da obra pronta",
-    texto:"Reforma de um apartamento antigo: sala integrada, varanda com mesa de madeira e banheiros renovados.",
-    fotos:[["vald-3-jantar-estar.jpg","Jantar e estar"],["vald-1-varanda.jpg","Varanda"],["vald-2-jantar-tv.jpg","Jantar e TV"],["vald-4-banheiro.jpg","Banheiro"]] },
-  { id:"psi", cat:"Comercial", sub:"Consultórios", nome:"Consultório de psicanálise", tipo:"Reforma de sala comercial", bairro:"Santo Amaro · PE", status:"Finalizado", midia:"Imagens do projeto",
-    texto:"Sala de atendimento, copa e banheiro. Verdes, madeira e luz baixa para uma escuta tranquila.",
-    fotos:[["psi-1-atendimento.jpg","Sala de atendimento"],["psi-2-diva.jpg","Divã"],["psi-3-hall-escada.jpg","Hall e escada"],["psi-4-copa.jpg","Copa"],["psi-5-corredor.jpg","Corredor"]] },
-  { id:"sol", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento no Edifício Solar di Cavalcanti", tipo:"Interiores de apartamento novo", bairro:"Madalena · PE", status:"Finalizado", midia:"Imagens do projeto",
-    texto:"Interiores completos de um apartamento novo: sala e jantar integrados, varanda, quarto e banheiros.",
-    fotos:[["sol-1-jantar-estar.jpg","Jantar e estar"],["sol-2-varanda.jpg","Varanda"],["sol-3-varanda-sala.jpg","Da varanda para a sala"],["sol-4-quarto.jpg","Quarto"],["sol-5-banheiro.jpg","Banheiro"]] },
-  { id:"mp", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento de Magda", subtitulo:"A experiência de ser cliente neste projeto", tipo:"Reforma de apartamento antigo", bairro:"Santo Amaro · PE", status:"Projeto", midia:"Imagens do projeto",
-    texto:"A casa de Magda, sócia da Duo Colab. Desta vez, a arquiteta foi também a cliente: reforma de apartamento antigo com sala integrada, jantar e quarto, decidida dos dois lados da prancheta.",
-    fotos:[["mp-1-sala-jantar.jpg","Sala e jantar"],["mp-2-estar.jpg","Estar"],["mp-3-jantar.jpg","Jantar"],["mp-4-sala-cozinha.jpg","Sala e cozinha"],["mp-5-quarto.jpg","Quarto"]] }
+  { id:"bento", slug:"ape-de-bento", grande:true, cat:"Residencial", sub:"Apartamentos", nome:"Apê de Bento", tipo:"Interiores", bairro:"Boa Viagem · PE", status:"Entregue",
+    card:P("bento-foto-jantar-2.jpg"), cardPos:"50% 70%", capa:P("bento-foto-jantar-2.jpg"), capaPos:"50% 62%",
+    resumo:"Interiores completos de um apartamento de 77,67 m², do levantamento à última peça no lugar: projeto, caderno técnico, marcenaria detalhada e acompanhamento da obra. Seis semanas do contrato à mudança.",
+    ficha:[["Local","Boa Viagem · PE"],["Área","77,67 m²"],["Escopo","Interiores e marcenaria"],["Etapas da Duo","Projeto · Técnico · Obra"]],
+    partida:{ titulo:"Uma cliente que ama cinza e uma mudança já marcada",
+      texto:["A base ficou clara e neutra, como ela pediu. A madeira e os verdes foram sugestão nossa, para dar personalidade sem perder a calma: o cinza esverdeado da marcenaria, o travertino, o tijolinho e os puxadores dourados.","O nome é do Bento, o cachorro da família e dono oficial do apê."],
+      lista:[["Sala de estar e jantar","28,54 m²"],["Convivência","7,37 m²"],["Varanda","4,11 m²"],["Suíte do casal","12,60 m²"],["Suíte de João","9,20 m²"],["Suíte de hóspedes e escritório","10,81 m²"]] },
+    projeto:{ titulo:"Primeiro a planta, depois a imagem",
+      texto:"O layout organiza fluxos, medidas e mobiliário de cada ambiente. A TV mudou de lado e o antigo canto da TV virou varanda, com tijolinho, mesa e conversa. As perspectivas mostram, antes da obra, como cada espaço vai ficar.",
+      planta:[P("bento-planta-layout.jpg"),"Planta de layout","organização dos ambientes e do mobiliário"],
+      renders:[["bento-projeto-4.jpg","Sala de estar e jantar","rack suspenso, painel de madeira e buffet"],["bento-render-suite.jpg","Suíte do casal","cabeceira em madeira com luz embutida"],["bento-joao-render-1.jpg","Quarto de João","cinza esverdeado, madeira e detalhes de tênis"],["bento-render-escritorio.jpg","Hóspedes e escritório","bancada em pedra e área de estudos"]],
+      mais:["bento-projeto-1.jpg","bento-projeto-2.jpg","bento-projeto-3.jpg","bento-render-jantar.jpg","bento-joao-render-5.jpg","bento-joao-render-4.jpg","bento-joao-render-2.jpg","bento-joao-render-3.jpg","bento-joao-projeto-1.jpg","bento-hospedes-par-1.jpg","bento-hospedes-projeto-1.jpg","bento-hospedes-projeto-2.jpg","bento-hospedes-projeto-3.jpg","bento-hospedes-projeto-4.jpg"] },
+    tecnico:{ titulo:"O que a obra precisa para executar sem improviso",
+      texto:"Cada decisão do projeto vira desenho técnico, com medida, material e especificação, para marceneiro, eletricista e equipe de obra trabalharem a partir do mesmo documento.",
+      lista:[["Plantas de reforma e de layout","caderno técnico"],["Forro e iluminação, comandos e pontos elétricos","caderno técnico"],["Tintas, texturas e revestimentos","caderno técnico"],["Marcenaria da sala e das três suítes","4 detalhamentos"],["Mesa de centro, mesa da varanda e mesa de hóspedes","peças sob medida"],["Espelho da sala de estar","detalhamento"],["Análise do caderno executivo da marcenaria","antes da produção"]] },
+    obra:{ titulo:"Nosso trabalho só termina na obra",
+      texto:"Na obra, o projeto encontra a realidade. Visitamos, conferimos e registramos cada ajuste para que o que foi desenhado seja o que é construído.",
+      croqui:[P("bento-croqui-visita.jpg"),"Croqui de ajustes","registrado na visita de obra"],
+      marcos:[["Visita de obra","Ajustes de iluminação e pontos elétricos marcados em croqui e enviados à equipe."],["Marcenaria","Caderno executivo do fornecedor conferido com o nosso detalhamento, item por item, antes da produção."],["Entrega","Conferência final dos ambientes antes da mudança."]],
+      foto:[P("bento-obra-led.jpg"),"Em obra","Maísa na conferência da iluminação","50% 30%"] },
+    compara:{ titulo:"O que foi desenhado é o que foi entregue", pares:[
+      { r:I("bento-projeto-2.jpg"), f:P("bento-foto-jantar-1.jpg"), fPos:"50% 60%", nome:"Jantar", texto:"Mesa de madeira, cadeiras estofadas, buffet e prateleiras: da perspectiva para a sala." },
+      { r:I("bento-render-jantar.jpg"), f:P("bento-foto-entrega.jpg"), fPos:"50% 70%", nome:"Estar e jantar", texto:"Parede de tijolinho, sofá claro e a mesa de madeira saíram do projeto para o dia a dia da família. Na foto, Magda e Maísa na entrega, com o Bento." } ] },
+    resultado:{ titulo:"O apartamento pronto", texto:"Madeira natural, puxadores dourados e luz indireta contínua ao longo da parede do jantar.",
+      fotos:[[P("bento-foto-jantar-2.jpg"),"Jantar com sanca iluminada","50% 60%"],[P("bento-foto-aparador-1.jpg"),"Aparador de madeira","50% 70%"],[P("bento-foto-aparador-2.jpg"),"Aparador e sanca","50% 60%"]] },
+    creditos:[["Projeto e acompanhamento","Duo Colab Arquitetura"],["Imagens do projeto","Duo Colab"],["Fotos da obra pronta","Duo Colab"]] },
+
+  { id:"ped", slug:"consultorio-pediatrico", cat:"Comercial", sub:"Consultórios", nome:"Consultório pediátrico no Edifício JAM Olinda", subtitulo:"Dra. Ana Celma e Dra. Magali Pedrosa", tipo:"Saúde · Interiores", bairro:"Casa Caiada · PE", status:"Entregue",
+    card:P("ped-1-espera.jpg"), capa:P("ped-1-espera.jpg"),
+    resumo:"Consultório de 40 m² com recepção, espera, copa, lavabo e sala de atendimento, pensado para a criança se sentir em casa.",
+    ficha:[["Local","Casa Caiada · PE"],["Área","40 m²"],["Tipo","Saúde · Interiores"],["Status","Entregue"]],
+    partida:{ titulo:"Um consultório onde a criança se sinta em casa", texto:["Montanhas pintadas, arcos na marcenaria e cores suaves organizam recepção, espera, copa, lavabo e sala de atendimento em 40 m²."] },
+    antesDepois:{ titulo:"O mesmo canto, antes e depois", pares:[
+      { a:P("ped-antes-espera.jpg"), aPos:"8% 50%", d:P("ped-depois-espera-magda.jpg"), nome:"Espera", texto:"Magda no mesmo canto: sala vazia no levantamento, espera pronta com o mural de montanhas." },
+      { a:P("ped-antes-recreacao.jpg"), d:P("ped-depois-recreacao.jpg"), nome:"Cantinho das crianças", texto:"Maísa de braços abertos no espaço vazio e, depois, no mesmo lugar, já com mural, banco e mesinha." } ] },
+    resultado:{ titulo:"O consultório pronto", mosaico:[["ped-1-espera.jpg","Espera"],["ped-2-recepcao.jpg","Recepção"],["ped-3-consultorio.jpg","Sala de atendimento"],["ped-4-mesa-mural.jpg","Mesa e mural"],["ped-5-exame.jpg","Bancada de exame"],["ped-6-recreacao.jpg","Cantinho das crianças"],["ped-7-mural.jpg","Mural do sol e das montanhas"],["ped-8-luminarias.jpg","Luminárias do consultório"],["ped-9-janela.jpg","Mesa diante da janela"]] } },
+
+  { id:"sind", slug:"peritos-criminais", cat:"Comercial", sub:"Escritórios", nome:"Sede dos Peritos Criminais de Pernambuco", tipo:"Corporativo · Interiores", bairro:"Ilha do Leite · PE", status:"Entregue",
+    card:P("sind-1-recepcao-reuniao.jpg"), capa:P("sind-1-recepcao-reuniao.jpg"),
+    resumo:"Recepção, sala de reunião, copa e espera pensadas para receber bem, com marcenaria sob medida e cor nos pontos certos.",
+    ficha:[["Local","Ilha do Leite · PE"],["Tipo","Corporativo · Interiores"],["Ambientes","Recepção, reunião, copa e espera"],["Status","Entregue"]],
+    resultado:{ titulo:"A sede pronta", mosaico:[["sind-1-recepcao-reuniao.jpg","Recepção e reunião"],["sind-3-espera.jpg","Espera"],["sind-2-copa.jpg","Copa"],["sind-4-estante.jpg","Estante"],["sind-5-detalhe.jpg","Detalhe"]] } },
+
+  { id:"vald", slug:"valdemar-de-oliveira", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento no Edifício Valdemar de Oliveira", tipo:"Reforma de apartamento antigo", bairro:"Boa Viagem · PE", status:"Entregue",
+    card:P("vald-3-jantar-estar.jpg"), capa:P("vald-3-jantar-estar.jpg"),
+    resumo:"Reforma de um apartamento antigo: sala integrada, varanda com mesa de madeira e banheiros renovados.",
+    ficha:[["Local","Boa Viagem · PE"],["Tipo","Reforma de apartamento antigo"],["Ambientes","Sala, varanda e banheiros"],["Status","Entregue"]],
+    resultado:{ titulo:"O apartamento pronto", mosaico:[["vald-3-jantar-estar.jpg","Jantar e estar"],["vald-1-varanda.jpg","Varanda"],["vald-2-jantar-tv.jpg","Jantar e TV"],["vald-4-banheiro.jpg","Banheiro"]] } },
+
+  { id:"psi", slug:"consultorio-psicanalise", cat:"Comercial", sub:"Consultórios", nome:"Consultório de psicanálise", tipo:"Reforma de sala comercial", bairro:"Santo Amaro · PE", status:"Projeto",
+    card:P("psi-1-atendimento.jpg"), capa:P("psi-1-atendimento.jpg"),
+    resumo:"Sala de atendimento, copa e banheiro. Verdes, madeira e luz baixa para uma escuta tranquila.",
+    ficha:[["Local","Santo Amaro · PE"],["Tipo","Reforma de sala comercial"],["Ambientes","Atendimento, copa e banheiro"],["Imagens","Perspectivas do projeto"]],
+    projeto:{ titulo:"O projeto em perspectiva", texto:"Verdes, madeira e luz baixa para uma escuta tranquila.", renders:[["proj/psi-1-atendimento.jpg","Sala de atendimento"],["proj/psi-2-diva.jpg","Divã"],["proj/psi-3-hall-escada.jpg","Hall e escada"],["proj/psi-4-copa.jpg","Copa"],["proj/psi-5-corredor.jpg","Corredor"]] } },
+
+  { id:"sol", slug:"solar-di-cavalcanti", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento no Edifício Solar di Cavalcanti", tipo:"Interiores de apartamento novo", bairro:"Madalena · PE", status:"Projeto",
+    card:P("sol-1-jantar-estar.jpg"), capa:P("sol-1-jantar-estar.jpg"),
+    resumo:"Interiores completos de um apartamento novo: sala e jantar integrados, varanda, quarto e banheiros.",
+    ficha:[["Local","Madalena · PE"],["Tipo","Interiores de apartamento novo"],["Ambientes","Sala, varanda, quarto e banheiros"],["Imagens","Perspectivas do projeto"]],
+    projeto:{ titulo:"O projeto em perspectiva", texto:"Sala e jantar integrados à varanda, quarto e banheiros pensados como um conjunto.", renders:[["proj/sol-1-jantar-estar.jpg","Jantar e estar"],["proj/sol-2-varanda.jpg","Varanda"],["proj/sol-3-varanda-sala.jpg","Da varanda para a sala"],["proj/sol-4-quarto.jpg","Quarto"],["proj/sol-5-banheiro.jpg","Banheiro"]] } },
+
+  { id:"mp", slug:"apartamento-de-magda", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento de Magda", subtitulo:"A experiência de ser cliente neste projeto", tipo:"Reforma de apartamento antigo", bairro:"Santo Amaro · PE", status:"Projeto",
+    card:P("mp-1-sala-jantar.jpg"), capa:P("mp-1-sala-jantar.jpg"),
+    resumo:"A casa de Magda, sócia da Duo Colab. Desta vez, a arquiteta foi também a cliente.",
+    ficha:[["Local","Santo Amaro · PE"],["Tipo","Reforma de apartamento antigo"],["Ambientes","Sala, jantar e quarto"],["Imagens","Perspectivas do projeto"]],
+    partida:{ titulo:"Dos dois lados da prancheta", texto:["Reforma de apartamento antigo com sala integrada, jantar e quarto, decidida pela arquiteta que também era a cliente."] },
+    projeto:{ titulo:"O projeto em perspectiva", renders:[["proj/mp-1-sala-jantar.jpg","Sala e jantar"],["proj/mp-2-estar.jpg","Estar"],["proj/mp-3-jantar.jpg","Jantar"],["proj/mp-4-sala-cozinha.jpg","Sala e cozinha"],["proj/mp-5-quarto.jpg","Quarto"]] } }
 ];
+
+/* ---------- Cards e filtros ---------- */
 const SUBS = { Residencial:["Casas","Apartamentos"], Comercial:["Empresas","Escritórios","Consultórios"] };
 let filtro = { cat:"Todos", sub:null };
-let projSel = projetos.findIndex(p=>!p.link);
 const visiveis = () => projetos.filter(p => (filtro.cat==="Todos" || p.cat===filtro.cat) && (!filtro.sub || p.sub===filtro.sub));
+const seloCls = s => s==="Em obra" ? " obra" : s==="Projeto" ? " proj" : "";
 function desenhaFiltros(){
   const n = c => projetos.filter(p=>c==="Todos"||p.cat===c).length;
   $("f1").innerHTML = ["Todos","Residencial","Comercial"].map(c=>`<button type="button" data-cat="${c}" aria-pressed="${filtro.cat===c}">${c}<sup>${n(c)}</sup></button>`).join("");
   $("f2").innerHTML = filtro.cat==="Todos" ? "" : SUBS[filtro.cat].map(sb=>{ const k = projetos.filter(p=>p.cat===filtro.cat&&p.sub===sb).length;
     return `<button type="button" data-sub="${sb}" aria-pressed="${filtro.sub===sb}" ${k?"":"disabled title=\"Em breve\""}>${sb}<sup>${k||"em breve"}</sup></button>`; }).join("");
 }
-function desenhaProj(rola){
+function desenhaProj(){
   desenhaFiltros();
   const vis = visiveis();
-  if(!vis.includes(projetos[projSel]) || projetos[projSel].link){ const pr = vis.find(p=>!p.link); if(pr) projSel = projetos.indexOf(pr); }
-  $("capas").innerHTML = vis.map(p=>{ const i = projetos.indexOf(p); const capa = p.capa || "/img/proj/"+p.fotos[0][0];
-    return `<button type="button" class="capa" aria-pressed="${i===projSel && !p.link}" data-i="${i}"><img src="${capa}" alt="" loading="lazy"><span class="selo rot">${esc(p.status)}</span><span><small class="cat">${esc(p.cat)} · ${esc(p.sub)}</small><b>${esc(p.nome)}</b>${p.subtitulo?`<small class="subt">${esc(p.subtitulo)}</small>`:""}<small>${esc(p.bairro)}</small></span></button>`; }).join("");
-  const p = projetos[projSel]; const temDet = vis.includes(p) && !p.link;
-  ["projInfo","projMos","projNota"].forEach(id=>$(id).hidden = !temDet);
-  if(!temDet){ $("projAD").hidden = true; return; }
-  $("projTipo").textContent = p.cat+" · "+p.sub; $("projNome").textContent = p.nome; $("projSub").hidden = !p.subtitulo; $("projSub").textContent = p.subtitulo||""; $("projTexto").textContent = p.texto;
-  $("projDl").innerHTML = `<dt>Tipo</dt><dd>${esc(p.tipo)}</dd><dt>Local</dt><dd>${esc(p.bairro)}</dd><dt>Status</dt><dd>${esc(p.status)}</dd><dt>Imagens</dt><dd>${esc(p.midia)}</dd>`;
-  const m = $("projMos"); m.classList.remove("entra"); void m.offsetWidth; m.classList.add("entra");
-  m.innerHTML = p.fotos.map(([f,l],i)=>`<figure class="${p.fotos.length===9?["larga","","","terco","terco","terco","terco","terco","terco"][i]:(i===0?"larga":"")}" style="animation-delay:${i*60}ms" data-zoom-src="/img/proj/${f}" data-zoom-legenda="${esc(p.nome+" · "+l)}" data-grupo="proj"><img src="/img/proj/${f}" alt="${esc(p.nome)}: ${esc(l)}" loading="lazy"></figure>`).join("");
-  const ad = $("projAD");
-  if(p.ad){ ad.hidden = false;
-    ad.innerHTML = `<span class="rot olho">Antes e depois</span>` + p.ad.map(x=>`<div class="ad-par"><div class="ad-txt"><h4>${esc(x.titulo)}</h4><p class="nota" style="margin:0">${esc(x.texto)}</p></div><figure data-zoom-src="/img/proj/${x.antes}" data-zoom-legenda="${esc(x.titulo)} · antes" data-grupo="ad"><img src="/img/proj/${x.antes}" alt="${esc(x.titulo)}, antes" loading="lazy" style="object-position:${x.posA}"><span class="et rot">Antes</span></figure><figure data-zoom-src="/img/proj/${x.depois}" data-zoom-legenda="${esc(x.titulo)} · depois" data-grupo="ad"><img src="/img/proj/${x.depois}" alt="${esc(x.titulo)}, depois" loading="lazy"><span class="et rot">Depois</span></figure></div>`).join("");
-  } else { ad.hidden = true; ad.innerHTML = ""; }
-  $("projNota").textContent = p.midia === "Fotos da obra pronta" ? "Fotos do espaço pronto e em uso." : "Imagens do projeto (renders).";
-  if(rola) $("projInfo").scrollIntoView({behavior:"smooth", block:"start"});
+  $("capas").innerHTML = vis.map((p,k)=>`<a class="capa${p.grande&&k===0?" grande":""}" href="#${p.slug}">
+    <span class="im"><img src="${p.card}" alt="" loading="lazy"${p.cardPos?` style="object-position:${p.cardPos}"`:""}><span class="selo rot${seloCls(p.status)}">${esc(p.status)}</span></span>
+    <span class="tx"><span><span class="cat">${esc(p.cat)} · ${esc(p.sub)}</span><b>${esc(p.nome)}</b><small>${esc(p.bairro)}</small></span><span class="abrir">Ver projeto</span></span></a>`).join("");
 }
-$("capas").addEventListener("click", e => { const b = e.target.closest(".capa"); if(!b) return; const p = projetos[+b.dataset.i];
-  if(p.link){ document.querySelector(p.link).scrollIntoView({behavior:"smooth"}); return; }
-  projSel = +b.dataset.i; desenhaProj(true); });
 $("filtros").addEventListener("click", e => { const b = e.target.closest("button"); if(!b || b.disabled) return;
   if(b.dataset.cat){ filtro = { cat:b.dataset.cat, sub:null }; }
   else { filtro.sub = filtro.sub===b.dataset.sub ? null : b.dataset.sub; }
   const h = filtro.cat==="Todos" ? "#projetos" : "#projetos-"+filtro.cat.toLowerCase(); if(location.hash!==h) history.replaceState(null,"",h);
-  desenhaProj(false); });
-function rotaProjetos(){ const m = location.hash.match(/^#projetos(?:-(residencial|comercial))?$/); if(!m) return;
-  filtro = { cat: m[1] ? m[1][0].toUpperCase()+m[1].slice(1) : "Todos", sub:null }; desenhaProj(false);
-  document.getElementById("projetos").scrollIntoView({behavior:"smooth"}); }
-addEventListener("hashchange", rotaProjetos);
-desenhaProj(false); if(/^#projetos-/.test(location.hash)) rotaProjetos();
+  desenhaProj(); });
+
+/* ---------- Estudo de caso ---------- */
+const caso = $("caso"); let casoAtual = null, veioDoSite = false, obsRev = null;
+const fig = (src,nome,desc,pos,grupo,cls="") => `<figure class="cs-fig ${cls}" data-zoom-src="${src}" data-zoom-legenda="${esc(nome+(desc?" · "+desc:""))}" data-grupo="${grupo}"><div class="ph"><img src="${src}" alt="${esc(nome+(desc?", "+desc:""))}" loading="lazy"${pos?` style="object-position:${pos}"`:""}></div>${nome?`<figcaption><b>${esc(nome)}</b>${esc(desc||"")}</figcaption>`:""}</figure>`;
+const cab = (n,rot,titulo) => `<div class="cs-num"><span>${String(n).padStart(2,"0")}</span><span class="rot">${rot}</span></div><h2>${esc(titulo)}</h2>`;
+const lista = l => `<ul class="cs-lista">${l.map(([a,b])=>`<li><span>${esc(a)}</span><span>${esc(b)}</span></li>`).join("")}</ul>`;
+function montaCaso(p){
+  const sec = []; let n = 0; const G = "cs-"+p.id;
+  if(p.partida){ n++; sec.push(["partida","Ponto de partida",`<section class="cs-cap cs-duas rev" id="cs-partida"><div>${cab(n,"Ponto de partida",p.partida.titulo)}</div><div>${p.partida.texto.map(t=>`<p class="cs-lead">${esc(t)}</p>`).join("")}${p.partida.lista?`<div class="cs-mt" style="margin-top:28px">${lista(p.partida.lista)}</div>`:""}</div></section>`]); }
+  if(p.projeto){ n++; const j = p.projeto;
+    const pl = j.planta ? `<div class="cs-mt cs-tec">${fig(j.planta[0],j.planta[1],j.planta[2],"",G+"-proj").replace('<div class="ph">','<div>').replace(/ style="object-position:[^"]*"/,"").replace('loading="lazy"','loading="lazy" style="position:static"')}</div>` : "";
+    const rs = j.renders.map(([f,nm,d])=>fig(I(f),nm,d||"","",G+"-proj")).join("");
+    const mais = j.mais ? `${j.mais.map(f=>`<span hidden data-zoom-src="${I(f)}" data-zoom-legenda="Imagem do projeto" data-grupo="${G}-proj"></span>`).join("")}<button type="button" class="link rot cs-mais" data-abre-grupo="${G}-proj">Ver todas as ${j.renders.length+j.mais.length+(j.planta?1:0)} imagens do projeto <span class="seta">→</span></button>` : "";
+    sec.push(["projeto","Projeto",`<section class="cs-cap rev" id="cs-projeto">${cab(n,"Projeto",j.titulo)}${j.texto?`<p class="cs-lead">${esc(j.texto)}</p>`:""}${pl}<div class="cs-renders cs-mt${(j.renders.length-1)%3===0?" tres":""}">${rs}</div>${mais}</section>`]); }
+  if(p.tecnico){ n++; sec.push(["tecnico","Detalhamento",`<section class="cs-cap cs-duas rev" id="cs-tecnico"><div>${cab(n,"Desenvolvimento técnico",p.tecnico.titulo)}<p class="cs-lead">${esc(p.tecnico.texto)}</p></div>${lista(p.tecnico.lista)}</section>`]); }
+  if(p.obra){ n++; const o = p.obra;
+    sec.push(["obra","Obra",`<section class="cs-cap rev" id="cs-obra">${cab(n,"Obra",o.titulo)}<div class="cs-obra cs-mt"><div class="cs-tec">${fig(o.croqui[0],o.croqui[1],o.croqui[2],"",G+"-obra").replace('<div class="ph">','<div>').replace('loading="lazy"','loading="lazy" style="position:static"')}</div><div><p class="cs-lead" style="margin-top:0">${esc(o.texto)}</p><ul class="cs-marcos">${o.marcos.map(([b,t])=>`<li><b>${esc(b)}</b>${esc(t)}</li>`).join("")}</ul>${o.foto?`<div style="margin-top:26px">${fig(o.foto[0],o.foto[1],o.foto[2],o.foto[3],G+"-obra")}</div>`:""}</div></div></section>`]); }
+  if(p.compara){ n++; sec.push(["compara","Projeto × obra",`<section class="cs-compara rev" id="cs-compara">${cab(n,"Projeto × obra",p.compara.titulo)}${p.compara.pares.map(x=>`<div class="cs-par"><div class="cs-fig r" data-zoom-src="${x.r}" data-zoom-legenda="${esc(x.nome)} · projeto" data-grupo="${G}-comp"><div class="ph"><span class="tag rot">Projeto</span><img src="${x.r}" alt="${esc(x.nome)}, perspectiva do projeto" loading="lazy"></div></div><div class="cs-fig" data-zoom-src="${x.f}" data-zoom-legenda="${esc(x.nome)} · entregue" data-grupo="${G}-comp"><div class="ph"><span class="tag rot e">Entregue</span><img src="${x.f}" alt="${esc(x.nome)}, obra pronta" loading="lazy" style="object-position:${x.fPos||"50% 50%"}"></div></div><p><b>${esc(x.nome)}.</b> ${esc(x.texto)}</p></div>`).join("")}</section>`]); }
+  if(p.antesDepois){ n++; sec.push(["compara","Antes × depois",`<section class="cs-compara rev" id="cs-compara">${cab(n,"Antes × depois",p.antesDepois.titulo)}${p.antesDepois.pares.map(x=>`<div class="cs-par igual"><div class="cs-fig" data-zoom-src="${x.a}" data-zoom-legenda="${esc(x.nome)} · antes" data-grupo="${G}-ad"><div class="ph"><span class="tag rot">Antes</span><img src="${x.a}" alt="${esc(x.nome)}, antes" loading="lazy" style="object-position:${x.aPos||"50% 50%"}"></div></div><div class="cs-fig" data-zoom-src="${x.d}" data-zoom-legenda="${esc(x.nome)} · depois" data-grupo="${G}-ad"><div class="ph"><span class="tag rot e">Depois</span><img src="${x.d}" alt="${esc(x.nome)}, depois" loading="lazy"></div></div><p><b>${esc(x.nome)}.</b> ${esc(x.texto)}</p></div>`).join("")}</section>`]); }
+  if(p.resultado){ n++; const r = p.resultado;
+    const corpo = r.fotos ? `<div class="cs-fotos cs-mt">${r.fotos.map(([f,l,pos])=>fig(f,l,"",pos,G+"-res")).join("")}</div>`
+      : `<div class="mosaico proj cs-mt">${r.mosaico.map(([f,l],i)=>`<figure class="${r.mosaico.length===9?["larga","","","terco","terco","terco","terco","terco","terco"][i]:(i===0?"larga":"")}" data-zoom-src="${P(f)}" data-zoom-legenda="${esc(l)}" data-grupo="${G}-res"><img src="${P(f)}" alt="${esc(p.nome)}: ${esc(l)}" loading="lazy"></figure>`).join("")}</div>`;
+    sec.push(["resultado","Resultado",`<section class="cs-cap rev" id="cs-resultado">${cab(n,"Resultado",r.titulo)}${r.texto?`<p class="cs-lead">${esc(r.texto)}</p>`:""}${corpo}</section>`]); }
+  const fichaFinal = [["Local",p.bairro],["Tipo",p.tipo],["Status",p.status],...(p.creditos||[["Projeto","Duo Colab Arquitetura"]])];
+  const prox = projetos[(projetos.indexOf(p)+1)%projetos.length];
+  $("csNome").textContent = p.nome; caso.setAttribute("aria-label","Estudo de caso: "+p.nome);
+  $("csIndice").innerHTML = sec.map(([id,nome])=>`<button type="button" data-alvo="cs-${id}">${nome}</button>`).join("");
+  $("csCorpo").innerHTML = `
+  <div class="cs-capa"><div class="tx"><span class="rot">${esc(p.cat)} · ${esc(p.tipo)} · ${esc(p.status)}</span><h1>${esc(p.nome)}</h1>${p.subtitulo?`<p class="sub">${esc(p.subtitulo)}</p>`:""}<p>${esc(p.resumo)}</p></div>
+    <div class="ph"><img src="${p.capa}" alt="${esc(p.nome)}"${p.capaPos?` style="object-position:${p.capaPos}"`:""}></div></div>
+  <div class="cs-ficha">${p.ficha.map(([k,v])=>`<div><b>${esc(k)}</b>${esc(v)}</div>`).join("")}</div>
+  ${sec.map(x=>x[2]).join("")}
+  <section class="cs-final"><div class="cs-duas"><div><span class="rot">Ficha técnica</span>${lista(fichaFinal)}</div>
+    <div><span class="rot">Seu projeto</span><h2>Quer um projeto pensado do desenho à obra?</h2><div class="cs-botoes"><a class="btn rot" href="#proposta" data-sai>Pedir proposta</a><button type="button" class="btn lin rot" data-fecha>← Voltar aos projetos</button></div></div></div></section>
+  <a class="cs-prox" href="#${prox.slug}"><span class="ph"><img src="${prox.card}" alt="" loading="lazy"></span><span><span class="rot">Próximo projeto</span><h3>${esc(prox.nome)} →</h3></span></a>`;
+  if(obsRev) obsRev.disconnect();
+  obsRev = new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add("vis"); obsRev.unobserve(x.target); } }),{root:caso,threshold:.06});
+  caso.querySelectorAll(".rev").forEach(el=>obsRev.observe(el));
+}
+let foco = null;
+function abreCaso(p){
+  if(casoAtual !== p){ montaCaso(p); casoAtual = p; }
+  caso.scrollTop = 0; $("csProg").style.width = "0";
+  if(caso.hidden){ foco = document.activeElement; caso.hidden = false; void caso.offsetWidth; }
+  caso.classList.add("on"); document.documentElement.style.overflow = "hidden";
+  caso.focus({preventScroll:true});
+  document.title = p.nome + " · Duo Colab Arquitetura";
+}
+const tituloOrig = document.title;
+function fechaCaso(){
+  if(caso.hidden) return;
+  caso.classList.remove("on"); document.documentElement.style.overflow = ""; document.title = tituloOrig;
+  setTimeout(()=>{ if(!caso.classList.contains("on")) caso.hidden = true; }, 400);
+}
+function sairDoCaso(destino){
+  if(veioDoSite && destino==="#projetos"){ veioDoSite = false; history.back(); return; }
+  history.pushState(null,"",destino); veioDoSite = false; rota();
+}
+function rota(){
+  const h = location.hash.slice(1);
+  const p = projetos.find(x=>x.slug===h);
+  if(p){ abreCaso(p); return; }
+  const estavaAberto = !caso.hidden && caso.classList.contains("on");
+  fechaCaso();
+  const m = location.hash.match(/^#projetos(?:-(residencial|comercial))?$/);
+  if(m){ const cat = m[1] ? m[1][0].toUpperCase()+m[1].slice(1) : "Todos"; if(cat!==filtro.cat){ filtro = { cat, sub:null }; desenhaProj(); } }
+  if(estavaAberto && casoAtual){
+    const alvo = h && !/^projetos/.test(h) ? document.getElementById(h) : null;
+    if(alvo){ alvo.scrollIntoView(); return; }
+    const el = document.querySelector(`.capa[href="#${casoAtual.slug}"]`) || $("projetos"); el.scrollIntoView({block:"center"}); foco && foco.focus && foco.focus({preventScroll:true}); }
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="#"]'); if(!a || e.defaultPrevented) return;
+  const h = a.getAttribute("href");
+  if(projetos.some(x=>"#"+x.slug===h)){ e.preventDefault(); veioDoSite = caso.hidden; history.pushState(null,"",h); rota(); return; }
+  if(!caso.hidden && caso.contains(a)){ e.preventDefault(); sairDoCaso(h); }
+});
+$("csFecha").onclick = () => sairDoCaso("#projetos");
+caso.addEventListener("click", e => {
+  if(e.target.closest("[data-fecha]")) sairDoCaso("#projetos");
+  const b = e.target.closest("[data-alvo]"); if(b) $(b.dataset.alvo).scrollIntoView({behavior:"smooth", block:"start"});
+  const g = e.target.closest("[data-abre-grupo]"); if(g) caso.querySelector(`[data-grupo="${g.dataset.abreGrupo}"]`).click();
+});
+addEventListener("keydown", e => { if(e.key==="Escape" && !caso.hidden && !$("zoom").open) sairDoCaso("#projetos"); });
+caso.addEventListener("scroll", () => {
+  const m = caso.scrollHeight - caso.clientHeight; $("csProg").style.width = (m>0 ? caso.scrollTop/m*100 : 0) + "%";
+  let at = null; for(const b of $("csIndice").children){ const s = $(b.dataset.alvo); if(s && s.getBoundingClientRect().top < innerHeight*.4) at = b; }
+  for(const b of $("csIndice").children) b.classList.toggle("at", b===at);
+}, {passive:true});
+addEventListener("popstate", () => { veioDoSite = false; rota(); });
+addEventListener("hashchange", rota);
+desenhaProj();
+if(location.hash) rota();
 
 /* ---------- Lightbox com navegação ---------- */
 const zoom = $("zoom"); let zLista = [], zI = 0;
