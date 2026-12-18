@@ -50,6 +50,9 @@ section{scroll-margin-top:70px}
 .btn-cliente:hover span{color:var(--creme);filter:invert(0)}
 .topo:not(.solido) .btn-cliente:hover span{color:var(--tinta)}
 .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:6px}
+.marca,.btn-cliente{white-space:nowrap}
+@media (max-width:600px){.marca-comp{display:none}.topo nav{gap:18px}.btn-cliente{padding:8px 12px}}
+@media (max-width:420px){.cli-comp{display:none}}
 @media (max-width:980px){
   .topo nav ul{display:none}
   .topo nav ul.aberto{display:flex;position:fixed;inset:64px 0 auto 0;flex-direction:column;gap:0;background:var(--creme);color:var(--tinta);padding:10px var(--m) 24px;border-bottom:1px solid var(--linha)}
@@ -66,7 +69,7 @@ section{scroll-margin-top:70px}
 .hero h1{font-size:clamp(60px,9.5vw,148px);max-width:9ch}
 .hero .sub{line-height:2.1}
 .hero .acoes{display:flex;gap:34px;flex-wrap:wrap;align-items:center}
-.hero .legenda{position:absolute;z-index:2;right:var(--m);bottom:30px;text-align:right;opacity:.85}
+.hero .legenda{position:absolute;z-index:2;right:calc(var(--m) + 70px);bottom:30px;text-align:right;opacity:.85}
 .hero{background:#2e2a22}
 .hero > img{object-position:50% 40%}
 .hero h1{font-size:clamp(48px,6.6vw,108px);max-width:11ch}
@@ -78,6 +81,13 @@ section{scroll-margin-top:70px}
 @media (max-width:899px){.hero > img{height:62%;object-position:50% 30%}.hero{background:#2e2a22}.hero::after{background:linear-gradient(0deg,#2e2a22 0%,#2e2a22 40%,rgba(46,42,34,0) 58%),linear-gradient(180deg,rgba(20,15,10,.6),transparent 14%)!important;}.hero .x{background:linear-gradient(0deg,rgba(20,15,10,.82) 0%,rgba(20,15,10,.35) 45%,rgba(20,15,10,.15) 100%)}.hero .legenda{display:none}}
 
 @media (max-width:700px){.hero .legenda{display:none}}
+/* Celular: foto em cima, texto abaixo, sem o título sobre as pessoas */
+@media (max-width:899px){
+  .hero{display:block;min-height:0}
+  .hero > img{position:relative;inset:auto;width:100%;height:50svh;min-height:300px;object-position:50% 22%;animation:none;transform:none}
+  .hero::after{bottom:auto;height:max(50svh,300px);background:linear-gradient(180deg,rgba(20,15,10,.55),transparent 24%),linear-gradient(0deg,#2e2a22 0%,rgba(46,42,34,0) 26%)!important}
+  .hero .conteudo{padding:0 var(--m) 64px;margin-top:-34px;gap:24px}
+}
 
 /* ---------- Manifesto ---------- */
 .manifesto{padding:clamp(90px,14vw,150px) var(--m);text-align:center;display:flex;flex-direction:column;align-items:center;gap:28px}
@@ -162,7 +172,8 @@ section{scroll-margin-top:70px}
 .capa:hover img{transform:scale(1.04);filter:none}
 .capa span{display:block;padding:10px 12px 12px;background:var(--creme)}
 .capa b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.1}
-.capa small{color:var(--suave);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.capa small{display:block;color:var(--suave);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-top:4px}
+.capa small.subt{text-transform:none;letter-spacing:0;font-size:13px;font-family:var(--serif);font-style:italic;margin-top:2px}
 .capa[aria-pressed="true"]{outline:1px solid var(--tinta);outline-offset:3px}
 .capa[aria-pressed="true"] img{filter:none}
 .capa .selo{top:10px;left:10px;font-size:10px;padding:4px 8px}
@@ -478,7 +489,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 
 <!-- ================= TOPO ================= -->
 <header class="topo" id="topo">
-  <a class="marca" href="#inicio">DUO COLAB / ARQUITETURA</a>
+  <a class="marca" href="#inicio" aria-label="Duo Colab Arquitetura, início">DUO COLAB<span class="marca-comp"> / ARQUITETURA</span></a>
   <nav aria-label="Principal">
     <ul class="rot" id="menu">
       <li class="tem-sub"><a href="#projetos">Projetos</a>
@@ -492,7 +503,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
       <li><a href="#sobre">Sobre nós</a></li>
       <li><a href="#proposta">Proposta</a></li>
     </ul>
-    <a class="btn-cliente rot" href="/portal"><span>Área do cliente</span></a>
+    <a class="btn-cliente rot" href="/portal"><span><span class="cli-comp">Área do </span>cliente</span></a>
     <button type="button" class="menu-btn rot" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
   </nav>
 </header>
@@ -529,8 +540,8 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
     <figure class="qg" data-zoom-src="/img/proj/ped-3-consultorio.jpg" data-zoom-legenda="Consultório pediátrico · atendimento" data-grupo="quadro"><img src="/img/proj/ped-3-consultorio.jpg" alt="Consultório pediátrico · atendimento" loading="lazy"></figure>
     <figure class="qh" data-zoom-src="/img/proj/vald-4-banheiro.jpg" data-zoom-legenda="Edifício Valdemar de Oliveira · banheiro" data-grupo="quadro"><img src="/img/proj/vald-4-banheiro.jpg" alt="Edifício Valdemar de Oliveira · banheiro" loading="lazy"></figure>
     <figure class="qi" data-zoom-src="/img/proj/sind-2-copa.jpg" data-zoom-legenda="Sede dos Peritos Criminais · copa" data-grupo="quadro"><img src="/img/proj/sind-2-copa.jpg" alt="Sede dos Peritos Criminais · copa" loading="lazy"></figure>
-    <figure class="qj" data-zoom-src="/img/proj/ped-6-recreacao.jpg" data-zoom-legenda="Consultório pediátrico · cantinho das crianças" data-grupo="quadro"><img src="/img/proj/ped-6-recreacao.jpg" alt="Consultório pediátrico · cantinho das crianças" loading="lazy"></figure>
-    <figure class="qk" data-zoom-src="/img/proj/sind-4-estante.jpg" data-zoom-legenda="Sede dos Peritos Criminais · estante" data-grupo="quadro"><img src="/img/proj/sind-4-estante.jpg" alt="Sede dos Peritos Criminais · estante" loading="lazy"></figure>
+    <figure class="qj" data-zoom-src="/img/proj/ped-2-recepcao.jpg" data-zoom-legenda="Consultório pediátrico · recepção" data-grupo="quadro"><img src="/img/proj/ped-2-recepcao.jpg" alt="Consultório pediátrico · recepção" loading="lazy" style="object-position:50% 62%"></figure>
+    <figure class="qk" data-zoom-src="/img/proj/sind-5-detalhe.jpg" data-zoom-legenda="Sede dos Peritos Criminais · detalhe" data-grupo="quadro"><img src="/img/proj/sind-5-detalhe.jpg" alt="Sede dos Peritos Criminais · detalhe" loading="lazy"></figure>
   </div>
   <div class="ufa">
     <span class="rot">O ufa</span>
@@ -858,7 +869,7 @@ function desenhaProj(rola){
   const vis = visiveis();
   if(!vis.includes(projetos[projSel]) || projetos[projSel].link){ const pr = vis.find(p=>!p.link); if(pr) projSel = projetos.indexOf(pr); }
   $("capas").innerHTML = vis.map(p=>{ const i = projetos.indexOf(p); const capa = p.capa || "/img/proj/"+p.fotos[0][0];
-    return `<button type="button" class="capa" aria-pressed="${i===projSel && !p.link}" data-i="${i}"><img src="${capa}" alt="" loading="lazy"><span class="selo rot">${esc(p.status)}</span><span><small class="cat">${esc(p.cat)} · ${esc(p.sub)}</small><b>${esc(p.nome)}</b>${p.subtitulo?`<small style="text-transform:none;letter-spacing:0;font-size:12.5px;font-family:var(--serif);font-style:italic">${esc(p.subtitulo)}</small>`:""}<small>${esc(p.bairro)}</small></span></button>`; }).join("");
+    return `<button type="button" class="capa" aria-pressed="${i===projSel && !p.link}" data-i="${i}"><img src="${capa}" alt="" loading="lazy"><span class="selo rot">${esc(p.status)}</span><span><small class="cat">${esc(p.cat)} · ${esc(p.sub)}</small><b>${esc(p.nome)}</b>${p.subtitulo?`<small class="subt">${esc(p.subtitulo)}</small>`:""}<small>${esc(p.bairro)}</small></span></button>`; }).join("");
   const p = projetos[projSel]; const temDet = vis.includes(p) && !p.link;
   ["projInfo","projMos","projNota"].forEach(id=>$(id).hidden = !temDet);
   if(!temDet){ $("projAD").hidden = true; return; }
