@@ -188,17 +188,16 @@ section{scroll-margin-top:70px}
 .foto-equipe.real img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 
 .mostras{padding:0 var(--m) 120px}
+.mostra-capas .capa .im{aspect-ratio:4/3.4}
+.capa.breve{cursor:default}
+.capa.breve .im{display:grid;place-items:center;background:var(--creme2)}
+.capa.breve .im img{position:static;width:34%;height:auto;object-fit:contain;opacity:.22;filter:none;transform:none!important}
+.capa.breve .abrir{border:0;color:var(--suave)}
+@media (max-width:560px){.capa.breve .im{aspect-ratio:16/6}.capa.breve .im img{width:auto;height:58%}}
+.capa .selo.premio{background:var(--terra);color:var(--creme)}
 .mostras .cab{padding:70px 0 10px;border-top:1px solid var(--linha);display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:end}
 .mostras .cab h2{font-size:clamp(44px,5.4vw,84px)}.mostras .cab p{color:#4a453e}
 @media (max-width:900px){.mostras .cab{grid-template-columns:1fr;gap:18px}}
-.edicoes{list-style:none;padding:0;margin:30px 0 26px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linha)}
-.edicoes li{padding:14px 16px 14px 0;border-bottom:1px solid var(--linha);display:flex;flex-direction:column;gap:4px;color:var(--suave)}
-.edicoes b{font-weight:400;color:var(--tinta)}
-.edicoes li[aria-current]{border-bottom:2px solid var(--tinta)}
-.edicoes li.premio span{color:var(--terra)}
-.edicoes li.premio span::before{content:"★ "}
-@media (max-width:700px){.edicoes{grid-template-columns:1fr}}
-.mostra-mos img{aspect-ratio:4/4.6}.mostra-mos figure.larga img{aspect-ratio:16/8;object-position:50% 45%}.mostra-mos figure.terco img{aspect-ratio:4/5}
 /* ---------- Processo ---------- */
 .processo{padding:110px var(--m);background:var(--creme2)}
 .processo h2,.servicos h2,.equipe h2{font-size:clamp(40px,4.6vw,68px);margin-bottom:46px}
@@ -693,13 +692,14 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
     <div><span class="rot olho">Mostras de arquitetura</span><h2 id="t-mostras">Mostra Jacaúna</h2></div>
     <p>Já assinamos três ambientes na Mostra Jacaúna, sempre no mesmo endereço: a fachada da loja, o primeiro espaço que o visitante vê. Cada edição é um laboratório para testar cor, material e ideias que depois chegam às casas dos nossos clientes.</p>
   </div>
-  <ol class="edicoes rot">
-    <li><b>1º ambiente</b><span>Fotos em breve</span></li>
-    <li class="premio"><b>2º ambiente</b><span>Premiado com uma viagem à Europa</span></li>
-    <li aria-current="true"><b>3º ambiente</b><span>Edição mais recente</span></li>
-  </ol>
-  <div class="mosaico mostra-mos"><figure class="larga" data-zoom-src="/img/mostras/jac3-1-ambiente.jpg" data-zoom-legenda="Mostra Jacaúna · O ambiente inteiro, na fachada da loja" data-grupo="mostra"><img src="/img/mostras/jac3-1-ambiente.jpg" alt="O ambiente inteiro, na fachada da loja" loading="lazy"></figure><figure class="" data-zoom-src="/img/mostras/jac3-2-estar.jpg" data-zoom-legenda="Mostra Jacaúna · Estar com sofá modular e mesas orgânicas" data-grupo="mostra"><img src="/img/mostras/jac3-2-estar.jpg" alt="Estar com sofá modular e mesas orgânicas" loading="lazy"></figure><figure class="" data-zoom-src="/img/mostras/jac3-3-jantar.jpg" data-zoom-legenda="Mostra Jacaúna · Jantar com espelho orgânico e arandela" data-grupo="mostra"><img src="/img/mostras/jac3-3-jantar.jpg" alt="Jantar com espelho orgânico e arandela" loading="lazy"></figure><figure class="terco" data-zoom-src="/img/mostras/jac3-4-sofa.jpg" data-zoom-legenda="Mostra Jacaúna · Sofá, nichos e as fotografias de árvores" data-grupo="mostra"><img src="/img/mostras/jac3-4-sofa.jpg" alt="Sofá, nichos e as fotografias de árvores" loading="lazy"></figure><figure class="terco" data-zoom-src="/img/mostras/jac3-5-poltrona.jpg" data-zoom-legenda="Mostra Jacaúna · Canto de leitura" data-grupo="mostra"><img src="/img/mostras/jac3-5-poltrona.jpg" alt="Canto de leitura" loading="lazy"></figure><figure class="terco" data-zoom-src="/img/mostras/jac3-6-mesa.jpg" data-zoom-legenda="Mostra Jacaúna · Centro de mesa em mosaico" data-grupo="mostra"><img src="/img/mostras/jac3-6-mesa.jpg" alt="Centro de mesa em mosaico" loading="lazy"></figure><figure class="" data-zoom-src="/img/mostras/jac3-7-nichos.jpg" data-zoom-legenda="Mostra Jacaúna · Painel de madeira com nichos verdes" data-grupo="mostra"><img src="/img/mostras/jac3-7-nichos.jpg" alt="Painel de madeira com nichos verdes" loading="lazy"></figure><figure class="" data-zoom-src="/img/mostras/jac3-9-cantinho.jpg" data-zoom-legenda="Mostra Jacaúna · Detalhes da estante" data-grupo="mostra"><img src="/img/mostras/jac3-9-cantinho.jpg" alt="Detalhes da estante" loading="lazy"></figure></div>
-  <p class="rot nota">3º ambiente · fotos profissionais da mostra.</p>
+  <div class="capas mostra-capas" id="capasMostra">
+    <a class="capa" href="#mostra-jacauna-3"><span class="im"><img src="/img/mostras/jac3-1-ambiente.jpg" alt="" loading="lazy"><span class="selo rot">Edição mais recente</span></span>
+      <span class="tx"><span><span class="cat">Mostra Jacaúna</span><b>3º ambiente</b><small>Fachada da loja · Recife · PE</small></span><span class="abrir">Ver ambiente</span></span></a>
+    <div class="capa breve"><span class="im"><img src="/img/cobogo.png" alt="" loading="lazy"><span class="selo rot premio">★ Premiado</span></span>
+      <span class="tx"><span><span class="cat">Mostra Jacaúna</span><b>2º ambiente</b><small>Premiado com uma viagem à Europa</small></span><span class="abrir">Fotos em breve</span></span></div>
+    <div class="capa breve"><span class="im"><img src="/img/cobogo.png" alt="" loading="lazy"></span>
+      <span class="tx"><span><span class="cat">Mostra Jacaúna</span><b>1º ambiente</b><small>A primeira participação da Duo</small></span><span class="abrir">Fotos em breve</span></span></div>
+  </div>
 </section>
 
 
@@ -995,6 +995,18 @@ const projetos = [
     projeto:{ titulo:"O projeto em perspectiva", renders:[["proj/mp-1-sala-jantar.jpg","Sala e jantar"],["proj/mp-2-estar.jpg","Estar"],["proj/mp-3-jantar.jpg","Jantar"],["proj/mp-4-sala-cozinha.jpg","Sala e cozinha"],["proj/mp-5-quarto.jpg","Quarto"]] } }
 ];
 
+const M = f => "/img/mostras/"+f;
+const mostras = [
+  { id:"jac3", slug:"mostra-jacauna-3", cat:"Mostras", sub:"Jacaúna", nome:"3º ambiente na Mostra Jacaúna", tipo:"Ambiente de mostra", bairro:"Recife · PE", status:"Edição mais recente",
+    card:M("jac3-1-ambiente.jpg"), capa:M("jac3-1-ambiente.jpg"),
+    resumo:"O terceiro ambiente que a Duo assinou na Mostra Jacaúna, sempre no mesmo lugar: a fachada da loja, o primeiro espaço que o visitante vê.",
+    ficha:[["Mostra","Jacaúna"],["Participação","3º ambiente"],["Espaço","Fachada da loja"],["Imagens","Fotos profissionais da mostra"]],
+    partida:{ titulo:"Um laboratório de cor, material e ideias", texto:["Cada edição da mostra é um laboratório para testar cor, material e ideias que depois chegam às casas dos nossos clientes. Neste ambiente: sofá modular, mesas orgânicas, painel de madeira com nichos verdes e fotografias de árvores."] },
+    resultado:{ titulo:"O ambiente na mostra", mosaico:[[M("jac3-1-ambiente.jpg"),"O ambiente inteiro, na fachada da loja"],[M("jac3-2-estar.jpg"),"Estar com sofá modular e mesas orgânicas"],[M("jac3-3-jantar.jpg"),"Jantar com espelho orgânico e arandela"],[M("jac3-4-sofa.jpg"),"Sofá, nichos e as fotografias de árvores"],[M("jac3-5-poltrona.jpg"),"Canto de leitura"],[M("jac3-6-mesa.jpg"),"Centro de mesa em mosaico"],[M("jac3-7-nichos.jpg"),"Painel de madeira com nichos verdes"],[M("jac3-8-arranjo.jpg"),"Arranjo"],[M("jac3-9-cantinho.jpg"),"Detalhes da estante"]] },
+    creditos:[["Projeto","Duo Colab Arquitetura"],["Mostra","Jacaúna"]] }
+];
+const todosCasos = () => projetos.concat(mostras);
+
 /* ---------- Cards e filtros ---------- */
 const SUBS = { Residencial:["Casas","Apartamentos"], Comercial:["Empresas","Escritórios","Consultórios"] };
 let filtro = { cat:"Todos", sub:null };
@@ -1039,7 +1051,7 @@ function montaCaso(p){
   if(p.antesDepois){ n++; sec.push(["compara","Antes × depois",`<section class="cs-compara rev" id="cs-compara">${cab(n,"Antes × depois",p.antesDepois.titulo)}${p.antesDepois.pares.map(x=>`<div class="cs-par igual"><div class="cs-fig" data-zoom-src="${x.a}" data-zoom-legenda="${esc(x.nome)} · antes" data-grupo="${G}-ad"><div class="ph"><span class="tag rot">Antes</span><img src="${x.a}" alt="${esc(x.nome)}, antes" loading="lazy" style="object-position:${x.aPos||"50% 50%"}"></div></div><div class="cs-fig" data-zoom-src="${x.d}" data-zoom-legenda="${esc(x.nome)} · depois" data-grupo="${G}-ad"><div class="ph"><span class="tag rot e">Depois</span><img src="${x.d}" alt="${esc(x.nome)}, depois" loading="lazy"></div></div><p><b>${esc(x.nome)}.</b> ${esc(x.texto)}</p></div>`).join("")}</section>`]); }
   if(p.resultado){ n++; const r = p.resultado;
     const corpo = r.fotos ? `<div class="cs-fotos cs-mt">${r.fotos.map(([f,l,pos])=>fig(f,l,"",pos,G+"-res")).join("")}</div>`
-      : `<div class="mosaico proj cs-mt">${r.mosaico.map(([f,l],i)=>`<figure class="${r.mosaico.length===9?["larga","","","terco","terco","terco","terco","terco","terco"][i]:(i===0?"larga":"")}" data-zoom-src="${P(f)}" data-zoom-legenda="${esc(l)}" data-grupo="${G}-res"><img src="${P(f)}" alt="${esc(p.nome)}: ${esc(l)}" loading="lazy"></figure>`).join("")}</div>`;
+      : `<div class="mosaico proj cs-mt">${r.mosaico.map(([f,l],i)=>`<figure class="${r.mosaico.length===9?["larga","","","terco","terco","terco","terco","terco","terco"][i]:(i===0?"larga":"")}" data-zoom-src="${f.startsWith("/")?f:P(f)}" data-zoom-legenda="${esc(l)}" data-grupo="${G}-res"><img src="${f.startsWith("/")?f:P(f)}" alt="${esc(p.nome)}: ${esc(l)}" loading="lazy"></figure>`).join("")}</div>`;
     sec.push(["resultado","Resultado",`<section class="cs-cap rev" id="cs-resultado">${cab(n,"Resultado",r.titulo)}${r.texto?`<p class="cs-lead">${esc(r.texto)}</p>`:""}${corpo}</section>`]); }
   const fichaFinal = [["Local",p.bairro],["Tipo",p.tipo],["Status",p.status],...(p.creditos||[["Projeto","Duo Colab Arquitetura"]])];
   const prox = projetos[(projetos.indexOf(p)+1)%projetos.length];
@@ -1058,6 +1070,7 @@ function montaCaso(p){
   caso.querySelectorAll(".rev").forEach(el=>obsRev.observe(el));
 }
 let foco = null;
+if("scrollRestoration" in history) history.scrollRestoration = "manual";
 function abreCaso(p){
   if(casoAtual !== p){ montaCaso(p); casoAtual = p; }
   caso.scrollTop = 0; $("csProg").style.width = "0";
@@ -1078,7 +1091,7 @@ function sairDoCaso(destino){
 }
 function rota(){
   const h = location.hash.slice(1);
-  const p = projetos.find(x=>x.slug===h);
+  const p = todosCasos().find(x=>x.slug===h);
   if(p){ abreCaso(p); return; }
   const estavaAberto = !caso.hidden && caso.classList.contains("on");
   fechaCaso();
@@ -1086,13 +1099,13 @@ function rota(){
   if(m){ const cat = m[1] ? m[1][0].toUpperCase()+m[1].slice(1) : "Todos"; if(cat!==filtro.cat){ filtro = { cat, sub:null }; desenhaProj(); } }
   if(estavaAberto && casoAtual){
     const alvo = h && !/^projetos/.test(h) ? document.getElementById(h) : null;
-    if(alvo){ alvo.scrollIntoView(); return; }
-    const el = document.querySelector(`.capa[href="#${casoAtual.slug}"]`) || $("projetos"); el.scrollIntoView({block:"center"}); foco && foco.focus && foco.focus({preventScroll:true}); }
+    if(alvo){ alvo.scrollIntoView({behavior:"instant"}); return; }
+    const el = document.querySelector(`.capa[href="#${casoAtual.slug}"]`) || $("projetos"); el.scrollIntoView({block:"center", behavior:"instant"}); foco && foco.focus && foco.focus({preventScroll:true}); }
 }
 document.addEventListener("click", e => {
   const a = e.target.closest('a[href^="#"]'); if(!a || e.defaultPrevented) return;
   const h = a.getAttribute("href");
-  if(projetos.some(x=>"#"+x.slug===h)){ e.preventDefault(); veioDoSite = caso.hidden; history.pushState(null,"",h); rota(); return; }
+  if(todosCasos().some(x=>"#"+x.slug===h)){ e.preventDefault(); veioDoSite = caso.hidden; history.pushState(null,"",h); rota(); return; }
   if(!caso.hidden && caso.contains(a)){ e.preventDefault(); sairDoCaso(h); }
 });
 $("csFecha").onclick = () => sairDoCaso("#projetos");
