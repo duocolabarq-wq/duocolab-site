@@ -177,7 +177,7 @@ export default async function PaginaProjeto({ params }: PageProps<"/portal/[id]"
 
         <footer className="ac-rodape">
           <img src="/img/logo_verde.png" alt="" />
-          Duo Colab Arquitetura · Sala 105, Empresarial Agamenon Magalhães · Av. Agamenon Magalhães, 2656 · Espinheiro, Recife/PE
+          Duo Colab Arquitetura · Empresarial Agamenon Magalhães · Av. Agamenon Magalhães, 2656 · Espinheiro, Recife/PE
           <br />Atualizado em {new Date(P.atualizado_em).toLocaleDateString("pt-BR")}
         </footer>
       </main>

@@ -36,7 +36,7 @@
   "founder": [{"@type": "Person", "name": "Magda Mendes"}, {"@type": "Person", "name": "Maísa Assunção"}],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Av. Agamenon Magalhães, 2656, Sala 105, Empresarial Agamenon Magalhães",
+    "streetAddress": "Empresarial Agamenon Magalhães, Av. Agamenon Magalhães, 2656 - Espinheiro",
     "addressLocality": "Recife",
     "addressRegion": "PE",
     "addressCountry": "BR"
@@ -262,6 +262,7 @@ section{scroll-margin-top:70px}
 .proposta .dados{margin-top:40px;display:grid;gap:18px}
 .proposta .dados div{display:flex;flex-direction:column;gap:2px}
 .proposta .dados .rot{opacity:.6}
+.proposta .dados .agenda{font-size:12.5px;opacity:.7;margin-top:4px}
 .proposta .dados span:not(.rot),.proposta .dados a{font-family:var(--serif);font-size:22px;line-height:1.3}
 .form{background:var(--creme);color:var(--tinta);padding:clamp(24px,3.4vw,44px)}
 .passos{display:flex;gap:6px;margin-bottom:28px}
@@ -278,6 +279,7 @@ section{scroll-margin-top:70px}
 .campo label{color:var(--suave)}
 .campo input,.campo textarea,.campo select{font:inherit;font-size:15px;background:transparent;border:0;border-bottom:1px solid var(--linha);padding:8px 0;color:var(--tinta);border-radius:0}
 .campo textarea{resize:vertical;min-height:80px}
+.campo-outro{margin-top:18px}
 .campo input:focus,.campo textarea:focus,.campo select:focus{outline:none;border-bottom-color:var(--tinta)}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media (max-width:600px){.duas{grid-template-columns:1fr}}
@@ -503,7 +505,12 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 .fases ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .fases ul li{border:1px solid var(--linha);padding:5px 10px;font-size:9.5px;color:var(--suave)}
 @media (max-width:900px){.fases{grid-template-columns:1fr}}
-.serv-intro{color:rgba(242,238,232,.75);margin:-26px 0 34px}
+.serv-intro{color:rgba(242,238,232,.75);margin:0 0 34px}
+.atuacao{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:50px;align-items:start;margin:-14px 0 56px;padding-bottom:44px;border-bottom:1px solid rgba(242,238,232,.18)}
+.atu-txt{font-family:var(--serif);font-size:clamp(22px,2.1vw,29px);line-height:1.3;max-width:none}
+.atu-lista{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.atu-lista li{border:1px solid rgba(242,238,232,.3);padding:7px 12px;font-size:10px;color:rgba(242,238,232,.85)}
+@media (max-width:900px){.atuacao{grid-template-columns:1fr;gap:26px}}
 
 /* ---------- Estudo de caso ---------- */
 .caso{position:fixed;inset:0;z-index:50;background:var(--creme);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
@@ -626,7 +633,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#mostras">Mostras</a></li>
       <li><a href="#sobre">Sobre nós</a></li>
-      <li><a href="#proposta">Proposta</a></li>
+      <li><a href="#proposta">Orçamento</a></li>
     </ul>
     <a class="btn-cliente rot" href="/portal"><span><span class="cli-comp">Área do </span>cliente</span></a>
     <button type="button" class="menu-btn rot" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -638,11 +645,11 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
   <img src="/img/equipe/capa-magda-maisa-jacauna.jpg" alt="Magda e Maísa, arquitetas e sócias da Duo Colab, no ambiente que assinaram na Mostra Jacaúna">
   <div class="conteudo">
     <h1>Projetamos, detalhamos e acompanhamos até a obra pronta.</h1>
-    <p class="hero-lead">Arquitetura e interiores em Recife: residências, consultórios e escritórios. Do primeiro desenho à entrega da chave, o que foi projetado é o que é construído.</p>
+    <p class="hero-lead">Arquitetura e interiores em Recife. Do primeiro desenho à entrega da chave, o que foi projetado é o que é construído.</p>
     <p class="rot sub">Magda e Maísa · Duo Colab · Recife, desde 2021</p>
     <div class="acoes">
       <a class="rot link" href="#projetos">Ver projetos <span class="seta" aria-hidden="true">→</span></a>
-      <a class="rot link" href="#proposta">Pedir proposta <span class="seta" aria-hidden="true">→</span></a>
+      <a class="rot link" href="#proposta">Pedir orçamento <span class="seta" aria-hidden="true">→</span></a>
     </div>
   </div>
   <p class="rot legenda">Magda e Maísa<br>Mostra Jacaúna</p>
@@ -724,6 +731,10 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 <section class="servicos" id="servicos" aria-labelledby="t-servicos">
   <span class="rot olho">Serviços</span>
   <h2 id="t-servicos">O que fazemos</h2>
+  <div class="atuacao">
+    <p class="atu-txt">Interiores são o centro do nosso trabalho, mas a Duo atua na arquitetura como um todo: casas do zero, reformas, espaços comerciais, de saúde e de serviços, legalização e projetos técnicos. Em todos eles, a entrega vai além da proposta estética: desenvolvemos o projeto, detalhamos cada solução para a execução e acompanhamos as etapas da obra.</p>
+    <ul class="atu-lista rot"><li>Interiores residenciais e comerciais</li><li>Arquitetura de casas</li><li>Reformas</li><li>Saúde, escritórios e varejo</li><li>Legalização e PCI</li><li>Projetos técnicos e executivos</li><li>Acompanhamento de obra</li></ul>
+  </div>
   <p class="serv-intro">Do projeto à execução, em pacote completo ou por etapas. Abra cada serviço para ver o que você recebe.</p>
   <ul class="serv-lista" id="servLista"></ul>
   <div class="pacotes">
@@ -769,13 +780,13 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 <section class="proposta" id="proposta" aria-labelledby="t-prop">
   <div class="prop-grid">
     <div class="intro">
-      <span class="rot olho">Novo projeto</span>
+      <span class="rot olho">Pedir orçamento</span>
       <h2 id="t-prop">Vamos conversar sobre o seu espaço?</h2>
-      <p>Conte um pouco do seu momento em quatro passos rápidos. A gente recebe tudo organizado e volta com os próximos passos para a sua proposta.</p>
+      <p>Conte um pouco do seu momento em quatro passos rápidos. A gente recebe tudo organizado e volta com os próximos passos para o seu orçamento.</p>
       <div class="dados">
         <div><span class="rot">WhatsApp</span><span>(81) 99625-2833</span></div>
         <div><span class="rot">Instagram</span><a href="https://www.instagram.com/duocolab.arq/">@duocolab.arq</a></div>
-        <div><span class="rot">Escritório</span><span>Sala 105, Empresarial Agamenon Magalhães<br>Av. Agamenon Magalhães, 2656 · Espinheiro, Recife</span></div>
+        <div><span class="rot">Escritório</span><span>Empresarial Agamenon Magalhães<br>Av. Agamenon Magalhães, 2656 · Espinheiro, Recife</span><small class="agenda">Atendimento presencial com hora marcada. Agende pelo WhatsApp.</small></div>
       </div>
     </div>
 
@@ -790,7 +801,9 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
           <button type="button">Reforma</button><button type="button">Espaço comercial</button>
           <button type="button">Legalização</button><button type="button">Consultoria</button>
           <button type="button">Projeto isolado (3D, executivo...)</button><button type="button">Ainda não sei</button>
+          <button type="button">Outro</button>
         </div>
+        <div class="campo campo-outro" id="cServOutro" hidden><label class="rot" for="fServOutro">Qual serviço você procura?</label><input id="fServOutro" maxlength="160" placeholder="Ex.: fachada, loja, área de lazer, paisagismo..."></div>
       </div>
 
       <div class="passo" data-p="1">
@@ -826,6 +839,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
         </div>
         <div class="campo"><label class="rot" for="fComo">Como conheceu a Duo?</label>
           <select id="fComo"><option value="">Escolha</option><option>Instagram</option><option>Indicação</option><option>Google</option><option>Fornecedor / parceiro</option><option>Outro</option></select></div>
+        <div class="campo campo-outro" id="cComoOutro" hidden><label class="rot" for="fComoOutro">Conte como conheceu a Duo</label><input id="fComoOutro" maxlength="160" placeholder="Ex.: mostra, evento, vi uma obra..."></div>
       </div>
 
       <div class="passo" data-p="4">
@@ -861,7 +875,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
       <span class="rot">Fale com a gente</span>
       <a class="rod-link" href="https://wa.me/5581996252833?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Duo%20Colab%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.2-1.6A11.8 11.8 0 0 0 20.5 3.5zM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.7zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3 3 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3z" fill="currentColor" stroke="none"/></svg><span><b>WhatsApp</b>(81) 99625-2833</span></a>
       <a class="rod-link" href="https://www.instagram.com/duocolab.arq/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><b>Instagram</b>@duocolab.arq</span></a>
-      <a class="rod-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Empresarial%20Agamenon%20Magalh%C3%A3es%2C%20Av.%20Agamenon%20Magalh%C3%A3es%2C%202656%2C%20Espinheiro%2C%20Recife%20-%20PE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Escritório</b>Empresarial Agamenon Magalhães, sala 105<br>Av. Agamenon Magalhães, 2656 · Espinheiro, Recife/PE</span></a>
+      <a class="rod-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Empresarial%20Agamenon%20Magalh%C3%A3es%2C%20Av.%20Agamenon%20Magalh%C3%A3es%2C%202656%2C%20Espinheiro%2C%20Recife%20-%20PE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Escritório</b>Empresarial Agamenon Magalhães<br>Av. Agamenon Magalhães, 2656 · Espinheiro, Recife/PE</span></a>
     </div>
     <div class="rod-mapa">
       <div class="mapa-box" id="mapaBox" data-src="https://www.google.com/maps?q=Empresarial%20Agamenon%20Magalh%C3%A3es%2C%20Av.%20Agamenon%20Magalh%C3%A3es%2C%202656%2C%20Espinheiro%2C%20Recife%20-%20PE&amp;output=embed">
@@ -912,34 +926,34 @@ const I = f => f.startsWith("/") ? f : "/img/"+f;
 const P = f => "/img/proj/"+f;
 
 const projetos = [
-  { id:"bento", slug:"ape-de-bento", grande:true, cat:"Residencial", sub:"Apartamentos", nome:"Apê de Bento", tipo:"Interiores", bairro:"Boa Viagem · PE", status:"Entregue",
-    card:P("bento-foto-jantar-2.jpg"), cardPos:"50% 70%", capa:P("bento-foto-jantar-2.jpg"), capaPos:"50% 62%",
+  { id:"apbv", slug:"apartamento-boa-viagem", grande:true, cat:"Residencial", sub:"Apartamentos", nome:"Apartamento em Boa Viagem", tipo:"Interiores", bairro:"Boa Viagem · PE", status:"Entregue",
+    card:P("apbv-foto-jantar-2.jpg"), cardPos:"50% 70%", capa:P("apbv-foto-jantar-2.jpg"), capaPos:"50% 62%",
     resumo:"Interiores completos de um apartamento de 77,67 m², do levantamento à última peça no lugar: projeto, caderno técnico, marcenaria detalhada e acompanhamento da obra. Seis semanas do contrato à mudança.",
     ficha:[["Local","Boa Viagem · PE"],["Área","77,67 m²"],["Escopo","Interiores e marcenaria"],["Etapas da Duo","Projeto · Técnico · Obra"]],
     partida:{ titulo:"Uma cliente que ama cinza e uma mudança já marcada",
-      texto:["A base ficou clara e neutra, como ela pediu. A madeira e os verdes foram sugestão nossa, para dar personalidade sem perder a calma: o cinza esverdeado da marcenaria, o travertino, o tijolinho e os puxadores dourados.","O nome é do Bento, o cachorro da família e dono oficial do apê."],
-      lista:[["Sala de estar e jantar","28,54 m²"],["Convivência","7,37 m²"],["Varanda","4,11 m²"],["Suíte do casal","12,60 m²"],["Suíte de João","9,20 m²"],["Suíte de hóspedes e escritório","10,81 m²"]] },
+      texto:["A base ficou clara e neutra, como ela pediu. A madeira e os verdes foram sugestão nossa, para dar personalidade sem perder a calma: o cinza esverdeado da marcenaria, o travertino, o tijolinho e os puxadores dourados."],
+      lista:[["Sala de estar e jantar","28,54 m²"],["Convivência","7,37 m²"],["Varanda","4,11 m²"],["Suíte do casal","12,60 m²"],["Suíte do filho","9,20 m²"],["Suíte de hóspedes e escritório","10,81 m²"]] },
     projeto:{ titulo:"Primeiro a planta, depois a imagem",
       texto:"O layout organiza fluxos, medidas e mobiliário de cada ambiente. A TV mudou de lado e o antigo canto da TV virou varanda, com tijolinho, mesa e conversa. As perspectivas mostram, antes da obra, como cada espaço vai ficar.",
-      planta:[P("bento-planta-layout.jpg"),"Planta de layout","organização dos ambientes e do mobiliário"],
-      renders:[["bento-projeto-4.jpg","Sala de estar e jantar","rack suspenso, painel de madeira e buffet"],["bento-render-suite.jpg","Suíte do casal","cabeceira em madeira com luz embutida"],["bento-joao-render-1.jpg","Quarto de João","cinza esverdeado, madeira e detalhes de tênis"],["bento-render-escritorio.jpg","Hóspedes e escritório","bancada em pedra e área de estudos"]],
-      mais:["bento-projeto-1.jpg","bento-projeto-2.jpg","bento-projeto-3.jpg","bento-render-jantar.jpg","bento-joao-render-5.jpg","bento-joao-render-4.jpg","bento-joao-render-2.jpg","bento-joao-render-3.jpg","bento-joao-projeto-1.jpg","bento-hospedes-par-1.jpg","bento-hospedes-projeto-1.jpg","bento-hospedes-projeto-2.jpg","bento-hospedes-projeto-3.jpg","bento-hospedes-projeto-4.jpg"] },
+      planta:[P("apbv-planta-layout.jpg"),"Planta de layout","organização dos ambientes e do mobiliário"],
+      renders:[["apbv-projeto-4.jpg","Sala de estar e jantar","rack suspenso, painel de madeira e buffet"],["apbv-render-suite.jpg","Suíte do casal","cabeceira em madeira com luz embutida"],["apbv-filho-render-1.jpg","Quarto do filho","cinza esverdeado, madeira e detalhes de tênis"],["apbv-render-escritorio.jpg","Hóspedes e escritório","bancada em pedra e área de estudos"]],
+      mais:["apbv-projeto-1.jpg","apbv-projeto-2.jpg","apbv-projeto-3.jpg","apbv-render-jantar.jpg","apbv-filho-render-5.jpg","apbv-filho-render-4.jpg","apbv-filho-render-2.jpg","apbv-filho-render-3.jpg","apbv-filho-projeto-1.jpg","apbv-hospedes-par-1.jpg","apbv-hospedes-projeto-1.jpg","apbv-hospedes-projeto-2.jpg","apbv-hospedes-projeto-3.jpg","apbv-hospedes-projeto-4.jpg"] },
     tecnico:{ titulo:"O que a obra precisa para executar sem improviso",
       texto:"Cada decisão do projeto vira desenho técnico, com medida, material e especificação, para marceneiro, eletricista e equipe de obra trabalharem a partir do mesmo documento.",
       lista:[["Plantas de reforma e de layout","caderno técnico"],["Forro e iluminação, comandos e pontos elétricos","caderno técnico"],["Tintas, texturas e revestimentos","caderno técnico"],["Marcenaria da sala e das três suítes","4 detalhamentos"],["Mesa de centro, mesa da varanda e mesa de hóspedes","peças sob medida"],["Espelho da sala de estar","detalhamento"],["Análise do caderno executivo da marcenaria","antes da produção"]] },
     obra:{ titulo:"Nosso trabalho só termina na obra",
       texto:"Na obra, o projeto encontra a realidade. Visitamos, conferimos e registramos cada ajuste para que o que foi desenhado seja o que é construído.",
-      croqui:[P("bento-croqui-visita.jpg"),"Croqui de ajustes","registrado na visita de obra"],
+      croqui:[P("apbv-croqui-visita.jpg"),"Croqui de ajustes","registrado na visita de obra"],
       marcos:[["Visita de obra","Ajustes de iluminação e pontos elétricos marcados em croqui e enviados à equipe."],["Marcenaria","Caderno executivo do fornecedor conferido com o nosso detalhamento, item por item, antes da produção."],["Entrega","Conferência final dos ambientes antes da mudança."]],
-      foto:[P("bento-obra-led.jpg"),"Em obra","Maísa na conferência da iluminação","50% 30%"] },
+      foto:[P("apbv-obra-led.jpg"),"Em obra","Maísa na conferência da iluminação","50% 30%"] },
     compara:{ titulo:"O que foi desenhado é o que foi entregue", pares:[
-      { r:I("bento-projeto-2.jpg"), f:P("bento-foto-jantar-1.jpg"), fPos:"50% 60%", nome:"Jantar", texto:"Mesa de madeira, cadeiras estofadas, buffet e prateleiras: da perspectiva para a sala." },
-      { r:I("bento-render-jantar.jpg"), f:P("bento-foto-entrega.jpg"), fPos:"50% 70%", nome:"Estar e jantar", texto:"Parede de tijolinho, sofá claro e a mesa de madeira saíram do projeto para o dia a dia da família. Na foto, Magda e Maísa na entrega, com o Bento." } ] },
+      { r:I("apbv-projeto-2.jpg"), f:P("apbv-foto-jantar-1.jpg"), fPos:"50% 60%", nome:"Jantar", texto:"Mesa de madeira, cadeiras estofadas, buffet e prateleiras: da perspectiva para a sala." },
+      { r:I("apbv-render-jantar.jpg"), f:P("apbv-foto-entrega.jpg"), fPos:"50% 70%", nome:"Estar e jantar", texto:"Parede de tijolinho, sofá claro e a mesa de madeira saíram do projeto para o dia a dia da família. Na foto, Magda e Maísa no dia da entrega." } ] },
     resultado:{ titulo:"O apartamento pronto", texto:"Madeira natural, puxadores dourados e luz indireta contínua ao longo da parede do jantar.",
-      fotos:[[P("bento-foto-jantar-2.jpg"),"Jantar com sanca iluminada","50% 60%"],[P("bento-foto-aparador-1.jpg"),"Aparador de madeira","50% 70%"],[P("bento-foto-aparador-2.jpg"),"Aparador e sanca","50% 60%"]] },
+      fotos:[[P("apbv-foto-jantar-2.jpg"),"Jantar com sanca iluminada","50% 60%"],[P("apbv-foto-aparador-1.jpg"),"Aparador de madeira","50% 70%"],[P("apbv-foto-aparador-2.jpg"),"Aparador e sanca","50% 60%"]] },
     creditos:[["Projeto e acompanhamento","Duo Colab Arquitetura"],["Imagens do projeto","Duo Colab"],["Fotos da obra pronta","Duo Colab"]] },
 
-  { id:"ped", slug:"consultorio-pediatrico", cat:"Comercial", sub:"Consultórios", nome:"Consultório pediátrico no Edifício JAM Olinda", subtitulo:"Dra. Ana Celma e Dra. Magali Pedrosa", tipo:"Saúde · Interiores", bairro:"Casa Caiada · PE", status:"Entregue",
+  { id:"ped", slug:"consultorio-pediatrico", cat:"Comercial", sub:"Consultórios", nome:"Consultório pediátrico em Olinda", tipo:"Saúde · Interiores", bairro:"Casa Caiada · PE", status:"Entregue",
     card:P("ped-1-espera.jpg"), capa:P("ped-1-espera.jpg"),
     resumo:"Consultório de 40 m² com recepção, espera, copa, lavabo e sala de atendimento, pensado para a criança se sentir em casa.",
     ficha:[["Local","Casa Caiada · PE"],["Área","40 m²"],["Tipo","Saúde · Interiores"],["Status","Entregue"]],
@@ -949,13 +963,13 @@ const projetos = [
       { a:P("ped-antes-recreacao.jpg"), d:P("ped-depois-recreacao.jpg"), nome:"Cantinho das crianças", texto:"Maísa de braços abertos no espaço vazio e, depois, no mesmo lugar, já com mural, banco e mesinha." } ] },
     resultado:{ titulo:"O consultório pronto", mosaico:[["ped-1-espera.jpg","Espera"],["ped-2-recepcao.jpg","Recepção"],["ped-3-consultorio.jpg","Sala de atendimento"],["ped-4-mesa-mural.jpg","Mesa e mural"],["ped-5-exame.jpg","Bancada de exame"],["ped-6-recreacao.jpg","Cantinho das crianças"],["ped-7-mural.jpg","Mural do sol e das montanhas"],["ped-8-luminarias.jpg","Luminárias do consultório"],["ped-9-janela.jpg","Mesa diante da janela"]] } },
 
-  { id:"sind", slug:"peritos-criminais", cat:"Comercial", sub:"Escritórios", nome:"Sede dos Peritos Criminais de Pernambuco", tipo:"Corporativo · Interiores", bairro:"Ilha do Leite · PE", status:"Entregue",
+  { id:"sind", slug:"sede-entidade-de-classe", cat:"Comercial", sub:"Escritórios", nome:"Sede de entidade de classe", tipo:"Corporativo · Interiores", bairro:"Ilha do Leite · PE", status:"Entregue",
     card:P("sind-1-recepcao-reuniao.jpg"), capa:P("sind-1-recepcao-reuniao.jpg"),
     resumo:"Recepção, sala de reunião, copa e espera pensadas para receber bem, com marcenaria sob medida e cor nos pontos certos.",
     ficha:[["Local","Ilha do Leite · PE"],["Tipo","Corporativo · Interiores"],["Ambientes","Recepção, reunião, copa e espera"],["Status","Entregue"]],
     resultado:{ titulo:"A sede pronta", mosaico:[["sind-1-recepcao-reuniao.jpg","Recepção e reunião"],["sind-3-espera.jpg","Espera"],["sind-2-copa.jpg","Copa"],["sind-4-estante.jpg","Estante"],["sind-5-detalhe.jpg","Detalhe"]] } },
 
-  { id:"vald", slug:"valdemar-de-oliveira", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento no Edifício Valdemar de Oliveira", tipo:"Reforma de apartamento antigo", bairro:"Boa Viagem · PE", status:"Entregue",
+  { id:"vald", slug:"reforma-boa-viagem", cat:"Residencial", sub:"Apartamentos", nome:"Reforma de apartamento em Boa Viagem", tipo:"Reforma de apartamento antigo", bairro:"Boa Viagem · PE", status:"Entregue",
     card:P("vald-3-jantar-estar.jpg"), capa:P("vald-3-jantar-estar.jpg"),
     resumo:"Reforma de um apartamento antigo: sala integrada, varanda com mesa de madeira e banheiros renovados.",
     ficha:[["Local","Boa Viagem · PE"],["Tipo","Reforma de apartamento antigo"],["Ambientes","Sala, varanda e banheiros"],["Status","Entregue"]],
@@ -967,7 +981,7 @@ const projetos = [
     ficha:[["Local","Santo Amaro · PE"],["Tipo","Reforma de sala comercial"],["Ambientes","Atendimento, copa e banheiro"],["Imagens","Perspectivas do projeto"]],
     projeto:{ titulo:"O projeto em perspectiva", texto:"Verdes, madeira e luz baixa para uma escuta tranquila.", renders:[["proj/psi-1-atendimento.jpg","Sala de atendimento"],["proj/psi-2-diva.jpg","Divã"],["proj/psi-3-hall-escada.jpg","Hall e escada"],["proj/psi-4-copa.jpg","Copa"],["proj/psi-5-corredor.jpg","Corredor"]] } },
 
-  { id:"sol", slug:"solar-di-cavalcanti", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento no Edifício Solar di Cavalcanti", tipo:"Interiores de apartamento novo", bairro:"Madalena · PE", status:"Projeto",
+  { id:"sol", slug:"apartamento-madalena", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento na Madalena", tipo:"Interiores de apartamento novo", bairro:"Madalena · PE", status:"Projeto",
     card:P("sol-1-jantar-estar.jpg"), capa:P("sol-1-jantar-estar.jpg"),
     resumo:"Interiores completos de um apartamento novo: sala e jantar integrados, varanda, quarto e banheiros.",
     ficha:[["Local","Madalena · PE"],["Tipo","Interiores de apartamento novo"],["Ambientes","Sala, varanda, quarto e banheiros"],["Imagens","Perspectivas do projeto"]],
@@ -1037,7 +1051,7 @@ function montaCaso(p){
   <div class="cs-ficha">${p.ficha.map(([k,v])=>`<div><b>${esc(k)}</b>${esc(v)}</div>`).join("")}</div>
   ${sec.map(x=>x[2]).join("")}
   <section class="cs-final"><div class="cs-duas"><div><span class="rot">Ficha técnica</span>${lista(fichaFinal)}</div>
-    <div><span class="rot">Seu projeto</span><h2>Quer um projeto pensado do desenho à obra?</h2><div class="cs-botoes"><a class="btn rot" href="#proposta" data-sai>Pedir proposta</a><button type="button" class="btn lin rot" data-fecha>← Voltar aos projetos</button></div></div></div></section>
+    <div><span class="rot">Seu projeto</span><h2>Quer um projeto pensado do desenho à obra?</h2><div class="cs-botoes"><a class="btn rot" href="#proposta" data-sai>Pedir orçamento</a><button type="button" class="btn lin rot" data-fecha>← Voltar aos projetos</button></div></div></div></section>
   <a class="cs-prox" href="#${prox.slug}"><span class="ph"><img src="${prox.card}" alt="" loading="lazy"></span><span><span class="rot">Próximo projeto</span><h3>${esc(prox.nome)} →</h3></span></a>`;
   if(obsRev) obsRev.disconnect();
   obsRev = new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add("vis"); obsRev.unobserve(x.target); } }),{root:caso,threshold:.06});
@@ -1160,17 +1174,19 @@ document.querySelectorAll("#formProp .opcoes").forEach(g => g.addEventListener("
     F[campo] = [...g.querySelectorAll('[aria-pressed="true"]')].map(x=>x.textContent); }
   else { g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); F[campo] = b.textContent; }
   $("erroForm").textContent = "";
+  if(campo==="servico"){ const tem = F.servico.includes("Outro"); $("cServOutro").hidden = !tem; if(tem && b.textContent==="Outro") $("fServOutro").focus(); }
 }));
+$("fComo").addEventListener("change", () => { const tem = $("fComo").value==="Outro"; $("cComoOutro").hidden = !tem; if(tem) $("fComoOutro").focus(); });
 document.querySelectorAll("#formProp .opcoes button").forEach(b=>b.setAttribute("aria-pressed","false"));
 function msgProposta(){
   const v = id => $(id).value.trim();
-  const L = [`Olá, Duo Colab! Vim pelo site e quero uma proposta.`, ``,
+  const L = [`Olá, Duo Colab! Vim pelo site e quero um orçamento.`, ``,
     `• Nome: ${v("fNome")}`, `• WhatsApp: ${v("fZap")}`,
-    `• Serviço: ${F.servico.join(", ")}`, `• Imóvel: ${F.imovel || "não informado"}`];
+    `• Serviço: ${F.servico.map(x => x==="Outro" && v("fServOutro") ? "Outro: "+v("fServOutro") : x).join(", ")}`, `• Imóvel: ${F.imovel || "não informado"}`];
   if(v("fBairro")) L.push(`• Local: ${v("fBairro")}`);
   if(v("fArea")) L.push(`• Área: ${v("fArea")}`);
   L.push(`• Momento: ${F.prazo || "não informado"}`);
-  if(v("fComo")) L.push(`• Conheci a Duo por: ${v("fComo")}`);
+  if(v("fComo")) L.push(`• Conheci a Duo por: ${v("fComo")==="Outro" && v("fComoOutro") ? "Outro: "+v("fComoOutro") : v("fComo")}`);
   if(v("fConta")) L.push(``, `Sobre o projeto: ${v("fConta")}`);
   return L.join("\n");
 }
@@ -1187,6 +1203,7 @@ $("formProp").addEventListener("submit", e => {
   e.preventDefault();
   const erro = t => { $("erroForm").textContent = t; };
   if(passo===0 && !F.servico.length) return erro("Escolha pelo menos uma opção.");
+  if(passo===0 && F.servico.includes("Outro") && !$("fServOutro").value.trim()){ $("fServOutro").focus(); return erro("Conte qual serviço você procura."); }
   if(passo===3){
     if(!$("fNome").value.trim()) return erro("Como podemos te chamar?");
     if($("fZap").value.replace(/\D/g,"").length < 10) return erro("Confira o número do WhatsApp, com DDD.");

@@ -50,7 +50,7 @@ export default async function Portal({ searchParams }: PageProps<"/portal">) {
       <BarraPortal />
       <main className="login">
         <div className="lado-img">
-          <img src="/img/bento-joao-render-5.jpg" alt="" />
+          <img src="/img/apbv-filho-render-5.jpg" alt="" />
           <p>Seu projeto, as decisões e os arquivos num lugar só.</p>
         </div>
         <div className="lado-form">
