@@ -234,6 +234,10 @@ section{scroll-margin-top:70px}
 .sobre-grid h2{margin-bottom:28px}
 .sobre-grid .texto p{color:#4a453e}
 .sobre-grid .texto p+p{margin-top:16px}
+.escritorio{float:right;width:min(42%,230px);margin:6px 0 12px 22px;cursor:zoom-in}
+.escritorio img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.escritorio figcaption{font-size:9.5px;color:var(--suave);margin-top:8px;line-height:1.6}
+.sobre-grid .texto .escritorio+p{margin-top:16px}
 @media (max-width:900px){.sobre-grid{grid-template-columns:1fr}}
 .foto-equipe{position:relative;aspect-ratio:4/3.1;margin:0;background:var(--creme3);overflow:hidden;display:flex;align-items:flex-end}
 .foto-equipe svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
@@ -504,6 +508,15 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 .fases ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .fases ul li{border:1px solid var(--linha);padding:5px 10px;font-size:9.5px;color:var(--suave)}
 @media (max-width:900px){.fases{grid-template-columns:1fr}}
+.na-obra{margin-top:70px;padding-top:40px;border-top:1px solid var(--linha)}
+.no-cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+.no-cab .olho{margin-bottom:10px}
+.no-cab h3{font-size:clamp(28px,3vw,42px);max-width:20ch}
+.no-dica{color:var(--suave);font-size:10px}
+.no-trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin:0 calc(var(--m)*-1);padding-left:var(--m);padding-right:var(--m);scrollbar-width:thin}
+.no-trilho figure{flex:none;width:clamp(210px,22vw,290px);margin:0;scroll-snap-align:start;cursor:zoom-in}
+.no-trilho img{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--creme3)}
+.no-trilho figcaption{font-size:12.5px;color:var(--suave);padding-top:8px}
 .serv-intro{color:rgba(242,238,232,.75);margin:0 0 34px}
 .atuacao{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:50px;align-items:start;margin:-14px 0 56px;padding-bottom:44px;border-bottom:1px solid rgba(242,238,232,.18)}
 .atu-txt{font-family:var(--serif);font-size:clamp(22px,2.1vw,29px);line-height:1.3;max-width:none}
@@ -592,6 +605,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
 @media (max-width:760px){.cs-par,.cs-par.igual{grid-template-columns:1fr}.cs-par .cs-fig:not(.r) .ph{aspect-ratio:4/5;height:auto;min-height:0}}
 .cs-fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .cs-fotos .ph{aspect-ratio:4/5}
+.cs-larga{margin-top:14px}.cs-larga .ph{aspect-ratio:16/9}
 @media (max-width:700px){.cs-fotos{grid-template-columns:1fr 1fr}.cs-fotos .cs-fig:first-child{grid-column:1/-1}}
 .cs-final{margin-top:clamp(80px,10vw,120px);background:var(--verde);color:var(--creme);padding:clamp(70px,9vw,100px) var(--m)}
 .cs-final .rot{color:var(--salvia)}
@@ -725,6 +739,10 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
     </li>
   </ol>
   <p class="rot" style="color:var(--suave)">O projeto pode ser contratado inteiro ou por etapas.</p>
+  <div class="na-obra">
+    <div class="no-cab"><div><span class="rot olho">Na obra</span><h3>Do terreno à última demão de tinta, a gente vai à obra.</h3></div><p class="rot no-dica" aria-hidden="true">Arraste para o lado →</p></div>
+    <div class="no-trilho"><figure data-zoom-src="/img/obra/obra-1-terreno.jpg" data-zoom-legenda="Na obra · No terreno, antes do primeiro traço" data-grupo="naobra"><img src="/img/obra/obra-1-terreno.jpg" alt="Magda e Maísa na obra: no terreno, antes do primeiro traço" loading="lazy"><figcaption>No terreno, antes do primeiro traço</figcaption></figure><figure data-zoom-src="/img/obra/obra-2-laje.jpg" data-zoom-legenda="Na obra · Na laje de uma casa em construção" data-grupo="naobra"><img src="/img/obra/obra-2-laje.jpg" alt="Magda e Maísa na obra: na laje de uma casa em construção" loading="lazy"><figcaption>Na laje de uma casa em construção</figcaption></figure><figure data-zoom-src="/img/obra/obra-3-estrutura.jpg" data-zoom-legenda="Na obra · Acompanhando a estrutura de uma casa" data-grupo="naobra"><img src="/img/obra/obra-3-estrutura.jpg" alt="Magda e Maísa na obra: acompanhando a estrutura de uma casa" loading="lazy"><figcaption>Acompanhando a estrutura de uma casa</figcaption></figure><figure data-zoom-src="/img/obra/obra-7-casa.jpg" data-zoom-legenda="Na obra · Casa em obra, estrutura pronta" data-grupo="naobra"><img src="/img/obra/obra-7-casa.jpg" alt="Magda e Maísa na obra: casa em obra, estrutura pronta" loading="lazy"><figcaption>Casa em obra, estrutura pronta</figcaption></figure><figure data-zoom-src="/img/obra/obra-4-demolicao.jpg" data-zoom-legenda="Na obra · Demolição numa reforma de apartamento" data-grupo="naobra"><img src="/img/obra/obra-4-demolicao.jpg" alt="Magda e Maísa na obra: demolição numa reforma de apartamento" loading="lazy"><figcaption>Demolição numa reforma de apartamento</figcaption></figure><figure data-zoom-src="/img/obra/obra-5-reforma.jpg" data-zoom-legenda="Na obra · Visita técnica durante a reforma" data-grupo="naobra"><img src="/img/obra/obra-5-reforma.jpg" alt="Magda e Maísa na obra: visita técnica durante a reforma" loading="lazy"><figcaption>Visita técnica durante a reforma</figcaption></figure><figure data-zoom-src="/img/obra/obra-6-cor.jpg" data-zoom-legenda="Na obra · Conferência de cor na parede" data-grupo="naobra"><img src="/img/obra/obra-6-cor.jpg" alt="Magda e Maísa na obra: conferência de cor na parede" loading="lazy"><figcaption>Conferência de cor na parede</figcaption></figure><figure data-zoom-src="/img/obra/obra-8-levantamento.jpg" data-zoom-legenda="Na obra · Levantamento de um apartamento vazio" data-grupo="naobra"><img src="/img/obra/obra-8-levantamento.jpg" alt="Magda e Maísa na obra: levantamento de um apartamento vazio" loading="lazy"><figcaption>Levantamento de um apartamento vazio</figcaption></figure></div>
+  </div>
 </section>
 
 <!-- ================= SERVIÇOS ================= -->
@@ -753,6 +771,7 @@ a.pasta:hover{border-color:var(--tinta);transform:translateY(-2px)}
       <p>A Duo Colab nasceu em 2021, em Recife, fundada pelas arquitetas Magda Mendes e Maísa Assunção. Começou remota, em plena pandemia, e em 2022 ganhou endereço no Espinheiro, onde está até hoje.</p>
       <p>Somos duas, mas sempre trabalhamos em equipe. Hoje somos seis, entre arquitetas, designer, desenho técnico e administrativo, e é esse time que acompanha seu projeto do briefing à entrega da chave.</p>
       <p>Magda e Maísa se conheceram na faculdade, em 2011. Desde então, nunca perderam a afinidade de trabalho, e o sonho do escritório próprio se realizou em 2021.</p>
+      <figure class="escritorio" data-zoom-src="/img/equipe/escritorio-duo-estante.jpg" data-zoom-legenda="O escritório da Duo, no Espinheiro"><img src="/img/equipe/escritorio-duo-estante.jpg" alt="Maísa no escritório da Duo Colab, diante da estante com pedra iluminada" loading="lazy"><figcaption class="rot">O escritório da Duo, no Espinheiro</figcaption></figure>
       <p>A Duo Colab já nasceu com uma ideia clara: trabalhar em equipe, nunca só as duas e nunca dividindo os clientes entre elas. Cada cliente é atendido pelas duas e por uma equipe inteira, com cada pessoa dando o melhor que tem.</p>
     </div>
     <figure class="foto-equipe real">
@@ -961,7 +980,7 @@ const projetos = [
     antesDepois:{ titulo:"O mesmo canto, antes e depois", pares:[
       { a:P("ped-antes-espera.jpg"), aPos:"8% 50%", d:P("ped-depois-espera-magda.jpg"), nome:"Espera", texto:"Magda no mesmo canto: sala vazia no levantamento, espera pronta com o mural de montanhas." },
       { a:P("ped-antes-recreacao.jpg"), d:P("ped-depois-recreacao.jpg"), nome:"Cantinho das crianças", texto:"Maísa de braços abertos no espaço vazio e, depois, no mesmo lugar, já com mural, banco e mesinha." } ] },
-    resultado:{ titulo:"O consultório pronto", mosaico:[["ped-1-espera.jpg","Espera"],["ped-2-recepcao.jpg","Recepção"],["ped-3-consultorio.jpg","Sala de atendimento"],["ped-4-mesa-mural.jpg","Mesa e mural"],["ped-5-exame.jpg","Bancada de exame"],["ped-6-recreacao.jpg","Cantinho das crianças"],["ped-7-mural.jpg","Mural do sol e das montanhas"],["ped-8-luminarias.jpg","Luminárias do consultório"],["ped-9-janela.jpg","Mesa diante da janela"]] } },
+    resultado:{ titulo:"O consultório pronto", mosaico:[["ped-1-espera.jpg","Espera"],["ped-2-recepcao.jpg","Recepção"],["ped-3-consultorio.jpg","Sala de atendimento"],["ped-4-mesa-mural.jpg","Mesa e mural"],["ped-5-exame.jpg","Bancada de exame"],["ped-6-recreacao.jpg","Cantinho das crianças"],["ped-7-mural.jpg","Mural do sol e das montanhas"],["ped-8-luminarias.jpg","Luminárias do consultório"],["ped-9-janela.jpg","Mesa diante da janela"],["ped-10-armario.jpg","Armário em arcos e bancada"],["ped-11-brinquedoteca.jpg","Brinquedoteca"],["ped-12-banheiro.jpg","Lavabo com espelho iluminado"]] } },
 
   { id:"sind", slug:"peritos-criminais", cat:"Comercial", sub:"Escritórios", nome:"Sede dos Peritos Criminais de Pernambuco", tipo:"Corporativo · Interiores", bairro:"Ilha do Leite · PE", status:"Entregue",
     card:P("sind-1-recepcao-reuniao.jpg"), capa:P("sind-1-recepcao-reuniao.jpg"),
@@ -974,6 +993,24 @@ const projetos = [
     resumo:"Reforma de um apartamento antigo: sala integrada, varanda com mesa de madeira e banheiros renovados.",
     ficha:[["Local","Boa Viagem · PE"],["Tipo","Reforma de apartamento antigo"],["Ambientes","Sala, varanda e banheiros"],["Status","Entregue"]],
     resultado:{ titulo:"O apartamento pronto", mosaico:[["vald-3-jantar-estar.jpg","Jantar e estar"],["vald-1-varanda.jpg","Varanda"],["vald-2-jantar-tv.jpg","Jantar e TV"],["vald-4-banheiro.jpg","Banheiro"]] } },
+
+  { id:"domthai", slug:"escritorio-domthai", cat:"Comercial", sub:"Escritórios", nome:"Escritório Domthai", tipo:"Corporativo · Interiores", status:"Entregue",
+    card:P("domthai-1-recepcao.jpg"), capa:P("domthai-1-recepcao.jpg"),
+    resumo:"Recepção e salas de reunião de uma empresa, com painel azul, marcenaria sob medida e a cidade como pano de fundo.",
+    ficha:[["Tipo","Corporativo · Interiores"],["Ambientes","Recepção e salas de reunião"],["Status","Entregue"],["Imagens","Fotos da obra pronta"]],
+    resultado:{ titulo:"O escritório pronto", fotos:[[P("domthai-1-recepcao.jpg"),"Recepção"],[P("domthai-2-painel.jpg"),"Painel azul com a arte de Recife"],[P("domthai-3-reuniao.jpg"),"Sala de reunião"]], larga:[P("domthai-4-reuniao-ampla.jpg"),"Sala de reunião ampla, com vista para a cidade"] } },
+
+  { id:"cav", slug:"consultorio-azul-e-verde", cat:"Comercial", sub:"Consultórios", nome:"Consultório azul e verde", tipo:"Saúde · Interiores", status:"Entregue",
+    card:P("cav-2-vista-geral.jpg"), capa:P("cav-2-vista-geral.jpg"),
+    resumo:"Espera e atendimento num mesmo espaço: azul profundo, verde suave, piso escuro, madeira e quadros de paisagens, com luz indireta no forro.",
+    ficha:[["Tipo","Saúde · Interiores"],["Ambientes","Espera e atendimento"],["Status","Entregue"],["Imagens","Fotos da obra pronta"]],
+    resultado:{ titulo:"O consultório pronto", fotos:[[P("cav-2-vista-geral.jpg"),"Vista geral"],[P("cav-3-poltrona.jpg"),"Poltrona e quadro de paisagem"],[P("cav-4-sofa.jpg"),"Sofá e parede verde"],[P("cav-1-aparador.jpg"),"Aparador e espelho orgânico"],[P("cav-5-vista-oposta.jpg"),"Vista oposta"]] } },
+
+  { id:"palha", slug:"apartamento-madeira-e-palha", cat:"Residencial", sub:"Apartamentos", nome:"Apartamento de madeira e palha", tipo:"Interiores", status:"Entregue",
+    card:P("palha-1-jantar-cozinha.jpg"), capa:P("palha-1-jantar-cozinha.jpg"),
+    resumo:"Jantar integrado à cozinha, sala com parede de tijolinho e luminárias de palha: madeira clara e fibras naturais em todo o apartamento.",
+    ficha:[["Tipo","Interiores"],["Ambientes","Sala, jantar e cozinha"],["Status","Entregue"],["Imagens","Fotos da obra pronta"]],
+    resultado:{ titulo:"O apartamento pronto", fotos:[[P("palha-1-jantar-cozinha.jpg"),"Jantar e cozinha integrados"],[P("palha-2-mesa.jpg"),"Mesa com pendente de palha"],[P("palha-3-sala.jpg"),"Sala com parede de tijolinho"],[P("palha-4-cozinha.jpg"),"Cozinha com painéis de palha"]] } },
 
   { id:"psi", slug:"consultorio-psicanalise", cat:"Comercial", sub:"Consultórios", nome:"Consultório de psicanálise", tipo:"Reforma de sala comercial", bairro:"Santo Amaro · PE", status:"Projeto",
     card:P("psi-1-atendimento.jpg"), capa:P("psi-1-atendimento.jpg"),
@@ -1023,7 +1060,7 @@ function desenhaProj(){
   const vis = visiveis();
   $("capas").innerHTML = vis.map((p,k)=>`<a class="capa${p.grande&&k===0?" grande":""}" href="#${p.slug}">
     <span class="im"><img src="${p.card}" alt="" loading="lazy"${p.cardPos?` style="object-position:${p.cardPos}"`:""}><span class="selo rot${seloCls(p.status)}">${esc(p.status)}</span></span>
-    <span class="tx"><span><span class="cat">${esc(p.cat)} · ${esc(p.sub)}</span><b>${esc(p.nome)}</b><small>${esc(p.bairro)}</small></span><span class="abrir">Ver projeto</span></span></a>`).join("");
+    <span class="tx"><span><span class="cat">${esc(p.cat)} · ${esc(p.sub)}</span><b>${esc(p.nome)}</b><small>${esc(p.bairro||p.tipo)}</small></span><span class="abrir">Ver projeto</span></span></a>`).join("");
 }
 $("filtros").addEventListener("click", e => { const b = e.target.closest("button"); if(!b || b.disabled) return;
   if(b.dataset.cat){ filtro = { cat:b.dataset.cat, sub:null }; }
@@ -1050,10 +1087,10 @@ function montaCaso(p){
   if(p.compara){ n++; sec.push(["compara","Projeto × obra",`<section class="cs-compara rev" id="cs-compara">${cab(n,"Projeto × obra",p.compara.titulo)}${p.compara.pares.map(x=>`<div class="cs-par"><div class="cs-fig r" data-zoom-src="${x.r}" data-zoom-legenda="${esc(x.nome)} · projeto" data-grupo="${G}-comp"><div class="ph"><span class="tag rot">Projeto</span><img src="${x.r}" alt="${esc(x.nome)}, perspectiva do projeto" loading="lazy"></div></div><div class="cs-fig" data-zoom-src="${x.f}" data-zoom-legenda="${esc(x.nome)} · entregue" data-grupo="${G}-comp"><div class="ph"><span class="tag rot e">Entregue</span><img src="${x.f}" alt="${esc(x.nome)}, obra pronta" loading="lazy" style="object-position:${x.fPos||"50% 50%"}"></div></div><p><b>${esc(x.nome)}.</b> ${esc(x.texto)}</p></div>`).join("")}</section>`]); }
   if(p.antesDepois){ n++; sec.push(["compara","Antes × depois",`<section class="cs-compara rev" id="cs-compara">${cab(n,"Antes × depois",p.antesDepois.titulo)}${p.antesDepois.pares.map(x=>`<div class="cs-par igual"><div class="cs-fig" data-zoom-src="${x.a}" data-zoom-legenda="${esc(x.nome)} · antes" data-grupo="${G}-ad"><div class="ph"><span class="tag rot">Antes</span><img src="${x.a}" alt="${esc(x.nome)}, antes" loading="lazy" style="object-position:${x.aPos||"50% 50%"}"></div></div><div class="cs-fig" data-zoom-src="${x.d}" data-zoom-legenda="${esc(x.nome)} · depois" data-grupo="${G}-ad"><div class="ph"><span class="tag rot e">Depois</span><img src="${x.d}" alt="${esc(x.nome)}, depois" loading="lazy"></div></div><p><b>${esc(x.nome)}.</b> ${esc(x.texto)}</p></div>`).join("")}</section>`]); }
   if(p.resultado){ n++; const r = p.resultado;
-    const corpo = r.fotos ? `<div class="cs-fotos cs-mt">${r.fotos.map(([f,l,pos])=>fig(f,l,"",pos,G+"-res")).join("")}</div>`
-      : `<div class="mosaico proj cs-mt">${r.mosaico.map(([f,l],i)=>`<figure class="${r.mosaico.length===9?["larga","","","terco","terco","terco","terco","terco","terco"][i]:(i===0?"larga":"")}" data-zoom-src="${f.startsWith("/")?f:P(f)}" data-zoom-legenda="${esc(l)}" data-grupo="${G}-res"><img src="${f.startsWith("/")?f:P(f)}" alt="${esc(p.nome)}: ${esc(l)}" loading="lazy"></figure>`).join("")}</div>`;
+    const corpo = r.fotos ? `<div class="cs-fotos cs-mt">${r.fotos.map(([f,l,pos])=>fig(f,l,"",pos,G+"-res")).join("")}</div>${r.larga?`<div class="cs-larga">${fig(r.larga[0],r.larga[1],"","",G+"-res")}</div>`:""}`
+      : `<div class="mosaico proj cs-mt">${r.mosaico.map(([f,l],i)=>`<figure class="${(r.mosaico.length-3)%3===0 && r.mosaico.length>=6 ? (i===0?"larga":i<3?"":"terco") : (i===0?"larga":"")}" data-zoom-src="${f.startsWith("/")?f:P(f)}" data-zoom-legenda="${esc(l)}" data-grupo="${G}-res"><img src="${f.startsWith("/")?f:P(f)}" alt="${esc(p.nome)}: ${esc(l)}" loading="lazy"></figure>`).join("")}</div>`;
     sec.push(["resultado","Resultado",`<section class="cs-cap rev" id="cs-resultado">${cab(n,"Resultado",r.titulo)}${r.texto?`<p class="cs-lead">${esc(r.texto)}</p>`:""}${corpo}</section>`]); }
-  const fichaFinal = [["Local",p.bairro],["Tipo",p.tipo],["Status",p.status],...(p.creditos||[["Projeto","Duo Colab Arquitetura"]])];
+  const fichaFinal = [...(p.bairro?[["Local",p.bairro]]:[]),["Tipo",p.tipo],["Status",p.status],...(p.creditos||[["Projeto","Duo Colab Arquitetura"]])];
   const prox = projetos[(projetos.indexOf(p)+1)%projetos.length];
   $("csNome").textContent = p.nome; caso.setAttribute("aria-label","Estudo de caso: "+p.nome);
   $("csIndice").innerHTML = sec.map(([id,nome])=>`<button type="button" data-alvo="cs-${id}">${nome}</button>`).join("");
